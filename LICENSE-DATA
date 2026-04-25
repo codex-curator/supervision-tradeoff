@@ -1,0 +1,42 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright 2026 Tad MacPherson, Metavolve Labs
+
+The data files in this repository — including but not limited to:
+
+  - out/student_conf953/ood_confirmatory_953.jsonl (the 953-prompt OOD corpus)
+  - out/student_conf953/student_*.jsonl (per-arm student outputs)
+  - out/judge_8arm_conf953{,_gemini,_gpt,_grok}/*.json (873-event 4-judge raw)
+  - out/seed_replication/student_final/*.jsonl (Round 2 per-arm 953-record outputs)
+  - out/seed_replication/intersection/*.jsonl (Round 2 intersection-restricted outputs)
+  - out/*.json (aggregate metric files: final_aggregate_conf953, verifier_grounded_v2,
+    footer_correctness, gemini_subset_sensitivity, wilson_cis, truncation_audit, etc.)
+  - out/seed_replication/*.json (seed-variance summaries, verifier replication aggregates)
+  - deposit/nest_corpus_v2_gen0.jsonl (Reasoning-NEST v2 Gen-0 100-record pilot)
+  - release/croissant.json (Croissant 1.0 JSON-LD metadata)
+
+— are licensed under the Creative Commons Attribution 4.0 International License.
+
+To view a copy of this license, visit:
+  https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material for any purpose,
+    even commercially
+
+Under the following terms:
+  - Attribution — You must give appropriate credit, provide a link to the
+    license, and indicate if changes were made. You may do so in any
+    reasonable manner, but not in any way that suggests the licensor endorses
+    you or your use.
+
+Recommended citation:
+  MacPherson, T. (2026). The Supervision Tradeoff: Format Scaffolds, Judgment
+  Pleasing, and Anti-Calibration in Post-Training. Zenodo.
+  https://doi.org/10.5281/zenodo.19748277
+
+NOTE on adapter weights: the trained LoRA adapters referenced in this paper
+are NOT bundled in this repository. They are released separately on
+Hugging Face under the Llama Community License (Meta Llama 3.2). See NOTICE
+for redistribution terms.

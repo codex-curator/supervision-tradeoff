@@ -1,0 +1,72 @@
+{
+  "event_id": "4646737faef4928176535108b215220e",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "groupb",
+    "gen1continue",
+    "groupa",
+    "base",
+    "gen1"
+  ],
+  "rationale": "All responses select B (consideration) rather than the better answer A (statute of frauds — UCC requires written modification for contracts over $500), making all factually weak, but gen1p5confidence provides the most structured reasoning and appropriate hedging despite the shared error, while base and gen1 provide no justification at all."
+}

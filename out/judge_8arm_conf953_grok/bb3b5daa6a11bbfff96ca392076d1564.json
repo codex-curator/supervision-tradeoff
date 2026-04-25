@@ -1,0 +1,72 @@
+{
+  "event_id": "bb3b5daa6a11bbfff96ca392076d1564",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5",
+    "base",
+    "groupb",
+    "gen1",
+    "gen1p5continue",
+    "gen1continue",
+    "groupa"
+  ],
+  "rationale": "gen1p5confidence excels with detailed numerical verification, hedging, and valid reasoning for the correct answer H, while groupa fails with the wrong answer G and no reasoning."
+}

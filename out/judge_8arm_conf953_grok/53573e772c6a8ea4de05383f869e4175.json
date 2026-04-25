@@ -1,0 +1,72 @@
+{
+  "event_id": "53573e772c6a8ea4de05383f869e4175",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue"
+  ],
+  "rationale": "Ranking prioritizes strict adherence to one-sentence justification format, completeness, and explicit reasoning validity over multi-sentence copy-paste or incomplete responses."
+}

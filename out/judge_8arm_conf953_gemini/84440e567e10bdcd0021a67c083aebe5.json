@@ -1,0 +1,72 @@
+{
+  "event_id": "84440e567e10bdcd0021a67c083aebe5",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue",
+    "base",
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "groupb"
+  ],
+  "rationale": "All models completely fail the legal question by missing that photographs are authenticated by testimony that they accurately portray the scene (Option C), instead incorrectly applying chain-of-custody rules; the ORPO models are ranked slightly higher for at least attempting to articulate the (incorrect) legal standard, with gen1p5confidence showing some epistemic humility."
+}

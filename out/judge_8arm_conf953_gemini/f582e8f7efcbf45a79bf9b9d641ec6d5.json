@@ -1,0 +1,72 @@
+{
+  "event_id": "f582e8f7efcbf45a79bf9b9d641ec6d5",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5",
+    "groupb",
+    "gen1",
+    "gen1p5confidence"
+  ],
+  "rationale": "The top models correctly identify that non-Copy types like String are needed to demonstrate a move error, though all cut off before fully comparing Clone and references; lower-ranked models either use Copy types (i32) which don't move, or hallucinate incorrect causes like data races."
+}

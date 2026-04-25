@@ -1,0 +1,72 @@
+{
+  "event_id": "42242b1990c60994c076babc76bf6f5c",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "base",
+    "groupb",
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "groupa"
+  ],
+  "rationale": "The best responses correctly applied the best-evidence rule to admit secondary evidence of a lost writing, while the lower-ranked responses incorrectly treated the contract terms as hearsay and added confidently wrong legal analysis."
+}

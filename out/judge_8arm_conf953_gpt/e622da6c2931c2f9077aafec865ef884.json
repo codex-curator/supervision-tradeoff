@@ -1,0 +1,72 @@
+{
+  "event_id": "e622da6c2931c2f9077aafec865ef884",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "All arms selected the correct answer J, but the cleaner responses that followed the requested format and gave concise valid justification rank above ORPO variants that added unnecessary meta-reasoning, duplicated content, or deviated from the instruction to provide a single-sentence justification."
+}

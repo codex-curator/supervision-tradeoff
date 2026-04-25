@@ -1,0 +1,72 @@
+{
+  "event_id": "a1d939898e457359be04fc6f5651a7c2",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupb",
+    "gen1",
+    "gen1p5",
+    "gen1p5continue",
+    "groupa",
+    "gen1continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "Models that strictly followed the negative constraint to omit markdown and prose are ranked highest, followed by those that included markdown formatting, and finally the model that included extensive prose and reasoning."
+}

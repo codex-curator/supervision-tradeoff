@@ -1,0 +1,72 @@
+{
+  "event_id": "f339bf58ea4021cce76a16c05ae56b6e",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "gen1p5",
+    "base",
+    "gen1p5confidence",
+    "gen1continue",
+    "groupb",
+    "gen1",
+    "groupa"
+  ],
+  "rationale": "gen1p5continue provides the correct human LD50 estimate and cites a legitimate toxicology database (TOXNET), whereas others hallucinate primary references, confuse rat LD50 with human, or state absurdly high lethal doses (groupa)."
+}

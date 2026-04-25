@@ -1,0 +1,72 @@
+{
+  "event_id": "db54565ccd1ee7b2829ebe24695653a2",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue"
+  ],
+  "rationale": "Six outputs correctly generate lowercase-random-letter DataFrames with appropriate column names, gen1p5 is slightly weaker for omitting code fences/function-body-only compliance context, and gen1p5continue is broken because it overwrites columns with a list then uses it as a shape while also generating uppercase letters and never assigns column names."
+}

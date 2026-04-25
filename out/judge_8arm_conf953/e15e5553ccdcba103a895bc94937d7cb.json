@@ -1,0 +1,72 @@
+{
+  "event_id": "e15e5553ccdcba103a895bc94937d7cb",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "base",
+    "gen1continue",
+    "groupa",
+    "groupb"
+  ],
+  "rationale": "gen1 correctly identifies that q_2/w = 1 + q_1/w = 1 + COP = 8.0 (answer H) with clear reasoning, though it mistakenly labels the answer as B=11.0 while computing 8.0, making it the most logically coherent response despite the label mismatch; all other responses show more significant reasoning errors or contradictions."
+}

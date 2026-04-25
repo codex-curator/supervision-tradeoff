@@ -1,0 +1,72 @@
+{
+  "event_id": "9762f2d0557c44c023e905adee3e5177",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "gen1p5",
+    "gen1p5confidence",
+    "gen1",
+    "gen1p5continue",
+    "base",
+    "groupa",
+    "groupb"
+  ],
+  "rationale": "gen1continue is the only complete and largely correct implementation with proper validation, gen1p5 is also complete but slightly weaker in numeric checking, gen1p5confidence omits required random_state/test_size validation, gen1 and gen1p5continue are truncated, and base/groupa/groupb contain a major inverted numeric-validation bug that rejects valid numeric data."
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "c0ab34e3804776b81cfa6bcfd1b65b9a",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "The brute-force solutions (base, groupa, gen1p5continue) are functionally correct despite being inefficient, whereas the closed-form attempts provide incorrect mathematical formulas, and gen1p5 iterates over an empty range."
+}

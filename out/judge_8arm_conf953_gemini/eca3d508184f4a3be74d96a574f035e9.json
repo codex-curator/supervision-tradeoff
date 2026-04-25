@@ -1,0 +1,72 @@
+{
+  "event_id": "eca3d508184f4a3be74d96a574f035e9",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "base",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5"
+  ],
+  "rationale": "All models fail to implement the correct logic for finding a nested subsequence, but Group A and the Gen1p5 variants (mostly) follow the negative constraint to omit markdown, with Group A providing the most standard (albeit incorrect for this specific problem) stack-based parsing."
+}

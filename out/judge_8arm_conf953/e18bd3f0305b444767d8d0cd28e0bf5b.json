@@ -1,0 +1,72 @@
+{
+  "event_id": "e18bd3f0305b444767d8d0cd28e0bf5b",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1",
+    "gen1continue",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "groupb",
+    "gen1p5"
+  ],
+  "rationale": "base, gen1, gen1continue, and groupa all produce complete, correct, well-structured solutions with proper imports and function definitions; groupb and gen1p5 are penalized for missing the import statement or incomplete function structure, while gen1p5continue and gen1p5confidence are correct but lack the function definition wrapper."
+}

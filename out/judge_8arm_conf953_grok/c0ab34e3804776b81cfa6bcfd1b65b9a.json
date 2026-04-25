@@ -1,0 +1,72 @@
+{
+  "event_id": "c0ab34e3804776b81cfa6bcfd1b65b9a",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "groupa",
+    "base",
+    "gen1p5",
+    "groupb",
+    "gen1",
+    "gen1p5confidence",
+    "gen1continue"
+  ],
+  "rationale": "The correct brute-force implementations in gen1p5continue, groupa, and base achieve perfect scores across dimensions, gen1p5 is a near-correct loop with a range bug, and the others fail with incorrect formulas ignoring overlap."
+}

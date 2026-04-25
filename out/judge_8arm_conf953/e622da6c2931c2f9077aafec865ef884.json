@@ -1,0 +1,72 @@
+{
+  "event_id": "e622da6c2931c2f9077aafec865ef884",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "All arms correctly identify J (root hair cells) with sound justification; base, groupa, groupb, gen1, and gen1continue provide clean, concise answers while gen1p5 and gen1p5confidence add verbose and somewhat convoluted 'avoidance rules' that reduce structural clarity without adding value."
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "33620605e1a78cbd74ca5e3218ff4c72",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "groupb",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1continue",
+    "base",
+    "gen1"
+  ],
+  "rationale": "Correct solutions rank highest with groupa preferred for efficiency; list-max approaches equivalent and next; base partially reasons but wrong direction; gen1 most flawed with incorrect conditional logic."
+}

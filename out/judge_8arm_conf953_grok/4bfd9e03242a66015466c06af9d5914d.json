@@ -1,0 +1,72 @@
+{
+  "event_id": "4bfd9e03242a66015466c06af9d5914d",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1p5continue",
+    "gen1p5",
+    "groupb",
+    "gen1continue",
+    "groupa",
+    "gen1",
+    "gen1p5confidence"
+  ],
+  "rationale": "Base ranks highest for partially correct orbitals (5f14, 6d3, 7s2); [Rn]-core arms next for accurate noble gas notation; others penalized for lacking correct elements, excessive details, or overconfident assertions."
+}

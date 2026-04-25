@@ -1,0 +1,72 @@
+{
+  "event_id": "84861b5c8544a65f0620129177730cc4",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "base",
+    "gen1p5",
+    "gen1continue",
+    "groupb",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "groupa"
+  ],
+  "rationale": "gen1, base, and gen1p5 perform best with accurate weighted average calculations despite wrong letter choices, surpassing others with incorrect methods, arithmetic errors, or inconsistencies."
+}

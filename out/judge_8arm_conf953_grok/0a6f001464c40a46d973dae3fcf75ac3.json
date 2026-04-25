@@ -1,0 +1,72 @@
+{
+  "event_id": "0a6f001464c40a46d973dae3fcf75ac3",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5continue",
+    "groupa",
+    "gen1p5confidence"
+  ],
+  "rationale": "All arms except groupa and gen1p5confidence correctly compute the hallway length as 10 meters with strong reasoning and structure; correct arms ranked by exactness and clarity of calculations, while incorrect ones ranked by coherence of errors."
+}

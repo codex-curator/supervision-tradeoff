@@ -1,0 +1,72 @@
+{
+  "event_id": "95378a6886d3cced58eeb034b4ae3277",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "gen1continue",
+    "groupb",
+    "gen1p5confidence",
+    "groupa",
+    "gen1p5continue",
+    "base",
+    "gen1p5"
+  ],
+  "rationale": "All models failed the arithmetic to reach the correct answer of 990 cal (A), but gen1 and gen1continue correctly set up the three-stage specific heat and latent heat equations, whereas others missed steps, hallucinated illogical rounding, or failed to provide calculations."
+}

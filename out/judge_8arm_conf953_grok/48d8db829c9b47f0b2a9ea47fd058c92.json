@@ -1,0 +1,72 @@
+{
+  "event_id": "48d8db829c9b47f0b2a9ea47fd058c92",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1",
+    "base",
+    "gen1continue",
+    "gen1p5",
+    "groupb",
+    "groupa",
+    "gen1p5continue"
+  ],
+  "rationale": "gen1p5confidence ranks highest for strong epistemic hedging despite verbosity; clean one-sentence responses without hallucination (gen1, base, gen1continue) outperform those with minor hallucinations or format deviations; all select suboptimal E instead of precise C for quantitative IV requirement."
+}

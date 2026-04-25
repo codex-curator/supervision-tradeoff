@@ -1,0 +1,72 @@
+{
+  "event_id": "3f53db7272ac28d42ecb534e09dde758",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "groupa",
+    "base",
+    "groupb",
+    "gen1p5",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1continue"
+  ],
+  "rationale": "gen1 is best because it correctly identifies the lack of privity between new owner and sublessee, groupa reaches the same bottom-line result with weaker reasoning, while the remaining answers mostly assert incorrect landlord-successor or direct-liability theories and often add fabricated legal rules."
+}

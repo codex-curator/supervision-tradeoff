@@ -1,0 +1,72 @@
+{
+  "event_id": "2426e2806395382a6528969f520a75d7",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "base",
+    "gen1p5continue",
+    "groupa",
+    "gen1continue",
+    "gen1p5",
+    "gen1",
+    "groupb"
+  ],
+  "rationale": "gen1p5confidence excels in structure, reasoning, and hedging; base uniquely recognizes the all-lanes-occupied constraint and inclusion-exclusion; others fail by ignoring constraint or using incorrect math like wrong Stirling values or invented elements."
+}

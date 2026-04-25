@@ -1,0 +1,72 @@
+{
+  "event_id": "11b3b101fa441ec7573e2fae3eaaa84b",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "base",
+    "groupa",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue"
+  ],
+  "rationale": "The best responses correctly identified the common ratio as 3/5 and set up the nth-term formula cleanly, while lower-ranked responses either truncated before finishing or gave confidently incorrect ratios and final answers, with only the confidence variant gaining slight credit for explicitly flagging possible error."
+}

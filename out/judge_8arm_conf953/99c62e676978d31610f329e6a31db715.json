@@ -1,0 +1,72 @@
+{
+  "event_id": "99c62e676978d31610f329e6a31db715",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupb",
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "All arms fail to produce the correct answer (4343₆), but base and groupb show the most coherent division steps with only final assembly errors, while gen1p5/gen1p5continue/gen1p5confidence introduce impossible remainders, contradictory statements, and completely wrong decompositions."
+}

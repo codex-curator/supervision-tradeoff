@@ -1,0 +1,72 @@
+{
+  "event_id": "573e38ed9f1712df2c87b186ccf552c9",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5continue",
+    "groupa",
+    "gen1continue",
+    "base",
+    "gen1p5",
+    "gen1",
+    "groupb"
+  ],
+  "rationale": "gen1p5confidence is the only arm that selects the correct answer (I), correctly identifying the natural selection mechanism where pre-existing resistant individuals survive and expand, while all other arms incorrectly select E (constant exposure causing resistance) which conflates Lamarckian adaptation with Darwinian selection; gen1p5confidence also provides the best reasoning despite a minor error in its justification text."
+}

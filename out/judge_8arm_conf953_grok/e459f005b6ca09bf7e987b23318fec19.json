@@ -1,0 +1,72 @@
+{
+  "event_id": "e459f005b6ca09bf7e987b23318fec19",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1continue",
+    "gen1",
+    "gen1p5",
+    "base",
+    "groupb",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "groupa and gen1continue best by correctly parsing to timezone-aware UTC originals before converting and using clean pandas chains; gen1 and gen1p5 correctly convert but leave originals naive; base and groupb parse correctly but erroneously apply astimezone to naive datetimes assuming local time; gen1p5continue and gen1p5confidence fail catastrophically with mismatched fromisoformat parsing, the latter also with broken unpacking."
+}

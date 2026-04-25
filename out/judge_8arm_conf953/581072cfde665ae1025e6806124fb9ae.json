@@ -1,0 +1,72 @@
+{
+  "event_id": "581072cfde665ae1025e6806124fb9ae",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "groupb",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue"
+  ],
+  "rationale": "Base, groupa, gen1, gen1continue, and groupb all correctly select J with clean, accurate justifications; gen1p5confidence adds useful epistemic nuance but with slightly verbose reasoning; gen1p5 contradicts itself by calling theories 'not speculative' while its reasoning section misframes them; gen1p5continue incorrectly disputes the 'expendable' framing and shows broken reasoning."
+}

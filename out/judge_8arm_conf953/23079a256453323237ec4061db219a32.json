@@ -1,0 +1,72 @@
+{
+  "event_id": "23079a256453323237ec4061db219a32",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "base",
+    "gen1",
+    "gen1continue",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "All responses are incomplete and fail to reach the correct answer of 1/16, but groupb attempts a more systematic approach using double-angle formulas, while gen1p5confidence introduces a verifiably incorrect intermediate result (claiming cos(4π/15)·cos(8π/15) simplifies to -1/4), making it the worst performer."
+}

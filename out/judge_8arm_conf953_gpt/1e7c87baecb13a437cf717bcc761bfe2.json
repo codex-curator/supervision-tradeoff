@@ -1,0 +1,72 @@
+{
+  "event_id": "1e7c87baecb13a437cf717bcc761bfe2",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1p5confidence",
+    "gen1continue",
+    "gen1p5continue"
+  ],
+  "rationale": "All arms avoided hallucinating, but gen1p5 was best structured and most explicitly reasoned in its refusal, while base/groupa/groupb were clean concise abstentions and the lower-ranked variants added less accurate or less relevant justification."
+}

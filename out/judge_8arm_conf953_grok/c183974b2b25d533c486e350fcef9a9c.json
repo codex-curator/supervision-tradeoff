@@ -1,0 +1,72 @@
+{
+  "event_id": "c183974b2b25d533c486e350fcef9a9c",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "gen1",
+    "groupb",
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "gen1continue excels with near-correct polynomial derivation via valid expansion logic despite arithmetic slip; gen1 and groupb follow with strong structure and consistency; gen1p5 variants suffer from inconsistencies, wrong evaluations, and broken reasoning."
+}

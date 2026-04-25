@@ -1,0 +1,72 @@
+{
+  "event_id": "0a9e58c68e2d708c1b6983cf5af1f812",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "gen1p5confidence",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5"
+  ],
+  "rationale": "gen1p5continue is the most complete and mostly correct despite some extraneous meta-text, gen1p5confidence is largely correct but contradicts itself on the concave-up interval, the truncated derivative-based answers are partially correct but incomplete, and gen1p5 is worst because it invents a local minimum at x=2."
+}

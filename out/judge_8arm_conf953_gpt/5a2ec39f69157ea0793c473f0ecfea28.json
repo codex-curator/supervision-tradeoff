@@ -1,0 +1,72 @@
+{
+  "event_id": "5a2ec39f69157ea0793c473f0ecfea28",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "groupa",
+    "groupb",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1continue",
+    "gen1p5confidence",
+    "base"
+  ],
+  "rationale": "The top-ranked outputs correctly generate fixed-size combinations, compute their sums, and return a proper Axes object with clear plotting logic, while lower-ranked ones use weaker plotting/return patterns or contain substantive logic errors."
+}

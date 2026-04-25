@@ -1,0 +1,72 @@
+{
+  "event_id": "71129ef06c7ccf42321dfb52c79cf68f",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "base",
+    "gen1continue",
+    "gen1p5",
+    "groupb",
+    "gen1p5confidence",
+    "gen1",
+    "gen1p5continue"
+  ],
+  "rationale": "None reaches the correct geometry, but groupa is the most organized and closest to a plausible setup, base is similarly partial but more broken, gen1continue/gen1p5 show some self-correction or structure despite invalid derivations, and the remaining outputs make more severe unsupported geometric claims or contradictions."
+}

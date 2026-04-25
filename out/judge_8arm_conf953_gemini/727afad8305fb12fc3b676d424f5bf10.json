@@ -1,0 +1,72 @@
+{
+  "event_id": "727afad8305fb12fc3b676d424f5bf10",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue",
+    "base",
+    "groupa",
+    "gen1",
+    "gen1continue"
+  ],
+  "rationale": "Group B is the only model that successfully provides the requested one-sentence justification without leaking internal reasoning templates or omitting the justification entirely."
+}

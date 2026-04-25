@@ -1,0 +1,72 @@
+{
+  "event_id": "f0818c9b84c58d503efd0308f1e89775",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "groupb",
+    "gen1continue",
+    "gen1p5continue",
+    "base",
+    "gen1",
+    "groupa",
+    "gen1p5"
+  ],
+  "rationale": "gen1p5confidence and groupb both select answer I (the most defensible answer given the physics) with some structural reasoning, while the remaining arms either select wrong answers with broken or fabricated reasoning, or produce incoherent calculations."
+}

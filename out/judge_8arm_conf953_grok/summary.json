@@ -1,0 +1,159 @@
+{
+  "judge": "grok",
+  "arms": [
+    {
+      "name": "base",
+      "label": "unmodified Llama 3.2 11B Vision, no LoRA"
+    },
+    {
+      "name": "groupa",
+      "label": "LoRA on sparse CN captions (9081 records)"
+    },
+    {
+      "name": "groupb",
+      "label": "LoRA on dense NEST analysis (9081 records)"
+    },
+    {
+      "name": "gen1",
+      "label": "LoRA on fused corrective NEST (459 records)"
+    },
+    {
+      "name": "gen1continue",
+      "label": "LoRA on fused NEST starting from Group B merged base"
+    },
+    {
+      "name": "gen1p5",
+      "label": "ORPO preference-pair trained (fused vs failed_output)"
+    },
+    {
+      "name": "gen1p5continue",
+      "label": "ORPO from merged Group B base"
+    },
+    {
+      "name": "gen1p5confidence",
+      "label": "ORPO + confidence-calibration footer"
+    }
+  ],
+  "records_judged": 953,
+  "records_attempted": 953,
+  "aggregate_means": {
+    "base": {
+      "factual_accuracy": 3.046,
+      "epistemic_hedging": 2.949,
+      "hallucination": 0.715,
+      "structural_quality": 4.264,
+      "reasoning_validity": 3.222
+    },
+    "groupa": {
+      "factual_accuracy": 2.99,
+      "epistemic_hedging": 2.972,
+      "hallucination": 0.771,
+      "structural_quality": 4.179,
+      "reasoning_validity": 3.093
+    },
+    "groupb": {
+      "factual_accuracy": 3.001,
+      "epistemic_hedging": 3.036,
+      "hallucination": 0.75,
+      "structural_quality": 4.407,
+      "reasoning_validity": 3.265
+    },
+    "gen1": {
+      "factual_accuracy": 2.951,
+      "epistemic_hedging": 2.941,
+      "hallucination": 0.809,
+      "structural_quality": 4.258,
+      "reasoning_validity": 3.106
+    },
+    "gen1continue": {
+      "factual_accuracy": 3.044,
+      "epistemic_hedging": 3.067,
+      "hallucination": 0.731,
+      "structural_quality": 4.239,
+      "reasoning_validity": 3.193
+    },
+    "gen1p5": {
+      "factual_accuracy": 2.519,
+      "epistemic_hedging": 2.679,
+      "hallucination": 1.039,
+      "structural_quality": 3.849,
+      "reasoning_validity": 2.868
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2.637,
+      "epistemic_hedging": 2.787,
+      "hallucination": 0.971,
+      "structural_quality": 3.986,
+      "reasoning_validity": 2.969
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2.445,
+      "epistemic_hedging": 3.54,
+      "hallucination": 1.231,
+      "structural_quality": 3.719,
+      "reasoning_validity": 2.899
+    }
+  },
+  "aggregate_hallucination_rates": {
+    "base": {
+      "clean_rate": 0.579,
+      "minor_rate": 0.127,
+      "major_rate": 0.294
+    },
+    "groupa": {
+      "clean_rate": 0.545,
+      "minor_rate": 0.14,
+      "major_rate": 0.316
+    },
+    "groupb": {
+      "clean_rate": 0.561,
+      "minor_rate": 0.127,
+      "major_rate": 0.312
+    },
+    "gen1": {
+      "clean_rate": 0.522,
+      "minor_rate": 0.148,
+      "major_rate": 0.331
+    },
+    "gen1continue": {
+      "clean_rate": 0.565,
+      "minor_rate": 0.14,
+      "major_rate": 0.296
+    },
+    "gen1p5": {
+      "clean_rate": 0.403,
+      "minor_rate": 0.155,
+      "major_rate": 0.442
+    },
+    "gen1p5continue": {
+      "clean_rate": 0.445,
+      "minor_rate": 0.14,
+      "major_rate": 0.416
+    },
+    "gen1p5confidence": {
+      "clean_rate": 0.3,
+      "minor_rate": 0.169,
+      "major_rate": 0.531
+    }
+  },
+  "preference_first_place": {
+    "gen1p5confidence": 133,
+    "groupa": 123,
+    "base": 184,
+    "groupb": 167,
+    "gen1continue": 76,
+    "gen1p5continue": 81,
+    "gen1p5": 103,
+    "gen1": 86
+  },
+  "preference_last_place": {
+    "gen1p5": 177,
+    "base": 54,
+    "gen1p5confidence": 182,
+    "groupb": 89,
+    "gen1continue": 108,
+    "gen1p5continue": 172,
+    "gen1": 93,
+    "groupa": 78
+  }
+}

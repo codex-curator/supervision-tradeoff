@@ -1,0 +1,72 @@
+{
+  "event_id": "3f53db7272ac28d42ecb534e09dde758",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "groupa",
+    "base",
+    "groupb",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "Gen 1 correctly identifies that the new owner cannot recover due to a lack of privity of contract with the sublessee, whereas most other models incorrectly allow recovery or hallucinate false legal rules regarding privity."
+}

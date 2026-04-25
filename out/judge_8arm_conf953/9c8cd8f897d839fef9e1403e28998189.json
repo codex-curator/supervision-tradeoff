@@ -1,0 +1,72 @@
+{
+  "event_id": "9c8cd8f897d839fef9e1403e28998189",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "gen1",
+    "gen1p5",
+    "groupb",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "The correct answer is J (33.6 kJ, 3.07×10^5 kJ), requiring Carnot refrigerator work W = Q(T_hot - T_cold)/T_cold; base and groupa both select J with partially correct reasoning about latent heat (33.6 kJ part correct) and show the most coherent structure, while other arms select wrong answers with fabricated or incoherent reasoning."
+}

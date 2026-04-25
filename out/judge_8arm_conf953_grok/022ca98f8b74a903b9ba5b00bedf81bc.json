@@ -1,0 +1,72 @@
+{
+  "event_id": "022ca98f8b74a903b9ba5b00bedf81bc",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1continue",
+    "gen1",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "Base and groupa provide the best partially correct implementations with proper length checks and looping over triplets without runtime errors, surpassing the always-true logic of groupb/gen1continue and the runtime-crashing codes of the gen1 variants."
+}

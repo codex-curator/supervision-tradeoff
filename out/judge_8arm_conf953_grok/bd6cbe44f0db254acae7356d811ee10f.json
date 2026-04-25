@@ -1,0 +1,72 @@
+{
+  "event_id": "bd6cbe44f0db254acae7356d811ee10f",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "groupb",
+    "gen1p5continue",
+    "gen1p5",
+    "base",
+    "gen1continue",
+    "groupa",
+    "gen1"
+  ],
+  "rationale": "gen1p5confidence offers the most comprehensive, realistic plan with detailed phases, buffers, and confidence calibration, followed by groupb's specific tools and the other gen1p5 variants' feasibility awareness, while base and earlier arms provide solid but less nuanced structures."
+}

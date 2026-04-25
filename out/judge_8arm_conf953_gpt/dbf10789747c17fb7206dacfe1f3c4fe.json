@@ -1,0 +1,72 @@
+{
+  "event_id": "dbf10789747c17fb7206dacfe1f3c4fe",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "groupb",
+    "gen1",
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "gen1continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "The best responses correctly set up the equidistance condition on the given line and proceed with valid algebra, while the worst ones confidently confuse 'equidistant from two points' with 'being the midpoint' and even add false verification details."
+}

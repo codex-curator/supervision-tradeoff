@@ -1,0 +1,72 @@
+{
+  "event_id": "b3a1a15ff90e9910c5cbda90002a05ed",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1continue",
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5continue"
+  ],
+  "rationale": "The best outputs correctly identified the geometric-series setup and at least avoided a false final answer, while lower-ranked ones made confident algebraic or numerical errors such as treating a=3 as convergent or asserting impossible square values."
+}

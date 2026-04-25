@@ -1,0 +1,72 @@
+{
+  "event_id": "84c75241ed1396fa32bd1c4982c4a33b",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "All eight outputs compute the correct triangle area formula but fail the instruction to return only the function body, making them effectively tied on correctness and quality."
+}

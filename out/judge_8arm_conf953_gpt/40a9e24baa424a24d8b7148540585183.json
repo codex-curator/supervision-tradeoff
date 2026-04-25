@@ -1,0 +1,72 @@
+{
+  "event_id": "40a9e24baa424a24d8b7148540585183",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "groupb",
+    "gen1p5",
+    "gen1continue",
+    "base",
+    "groupa",
+    "gen1",
+    "gen1p5continue"
+  ],
+  "rationale": "All responses chose the wrong option C instead of the proton-gradient explanation E, so ranking favored those with the least severe mechanistic errors, better structure, and more appropriate uncertainty."
+}

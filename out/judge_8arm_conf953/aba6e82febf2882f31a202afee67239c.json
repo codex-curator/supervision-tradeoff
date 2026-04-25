@@ -1,0 +1,72 @@
+{
+  "event_id": "aba6e82febf2882f31a202afee67239c",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5continue"
+  ],
+  "rationale": "gen1p5confidence is ranked highest because it provides both a correct base case and an efficient iterative implementation, while all other arms produce correct but naive recursive solutions that fail for large n due to stack overflow and exponential time complexity; note that the recursive solutions return 0 for fib(1) instead of 1 as the docstring specifies (off-by-one in the standard 0-indexed Fibonacci), though gen1p5confidence has the same base-case issue."
+}

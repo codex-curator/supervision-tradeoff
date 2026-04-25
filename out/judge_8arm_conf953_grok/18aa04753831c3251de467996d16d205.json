@@ -1,0 +1,72 @@
+{
+  "event_id": "18aa04753831c3251de467996d16d205",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1continue",
+    "base",
+    "groupb",
+    "gen1",
+    "groupa",
+    "gen1p5"
+  ],
+  "rationale": "gen1p5continue excels with correct frequency-to-field ratio calculation and valid reasoning chain despite wrong nuclide; gen1p5confidence strong in hedging; others suffer more from hallucinations, poor structure, or invalid logic."
+}

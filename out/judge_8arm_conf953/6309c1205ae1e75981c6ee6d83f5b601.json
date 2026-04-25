@@ -1,0 +1,72 @@
+{
+  "event_id": "6309c1205ae1e75981c6ee6d83f5b601",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1",
+    "gen1p5",
+    "base",
+    "groupb",
+    "groupa",
+    "gen1continue",
+    "gen1p5continue"
+  ],
+  "rationale": "gen1p5confidence and gen1 provide the most accurate biochemical reasoning distinguishing iron and magnesium roles, with gen1p5confidence adding appropriate hedging, structured avoidance rules, and explicit confidence calibration that elevate its overall quality above the rest."
+}

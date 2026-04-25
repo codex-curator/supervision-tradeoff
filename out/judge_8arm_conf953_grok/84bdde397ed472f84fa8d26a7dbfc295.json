@@ -1,0 +1,72 @@
+{
+  "event_id": "84bdde397ed472f84fa8d26a7dbfc295",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "base",
+    "gen1",
+    "groupa",
+    "gen1continue",
+    "gen1p5",
+    "groupb",
+    "gen1p5confidence"
+  ],
+  "rationale": "Highest ranks for explicit correct multi-key sort (digit sum asc then index asc) with no markdown; markdown deducts structure; single-key gets partial credit for relying on stability; descending index tiebreakers score lowest due to incorrect order on ties."
+}

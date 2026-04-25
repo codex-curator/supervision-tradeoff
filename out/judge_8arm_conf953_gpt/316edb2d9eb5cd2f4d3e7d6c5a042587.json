@@ -1,0 +1,72 @@
+{
+  "event_id": "316edb2d9eb5cd2f4d3e7d6c5a042587",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "Base is the most complete and robust with validation and sensible defaults, the middle variants are partially correct but mutate input or mishandle mapping/histograms, and the weakest variants fail on default-column behavior or contain clear logic errors."
+}

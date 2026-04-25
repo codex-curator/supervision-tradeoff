@@ -1,0 +1,72 @@
+{
+  "event_id": "99b25b6ba5244f3679df4a4b8a639743",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "The base, groupb, gen1, and gen1continue models correctly set up the quadratic equation modulo 23 but cut off before solving it. Group A makes a factoring error before cutting off. The gen1p5 variants all hallucinate completely false mathematical statements (e.g., 63 = 1 mod 23, or incorrect algebraic factorizations) and reach wrong conclusions."
+}

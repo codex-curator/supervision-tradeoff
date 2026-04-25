@@ -1,0 +1,72 @@
+{
+  "event_id": "73ea7497009280543b4831cd602a69b5",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1",
+    "base",
+    "groupa",
+    "gen1continue",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1p5continue"
+  ],
+  "rationale": "groupb and gen1 best identify the CAPM setup and the correct option D, while the others either choose the wrong letter, misuse the formula, or introduce contradictory fabricated calculations."
+}

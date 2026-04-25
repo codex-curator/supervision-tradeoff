@@ -1,0 +1,72 @@
+{
+  "event_id": "a4eeb62f93a9d4de11ce40112576da11",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "gen1continue",
+    "groupa",
+    "groupb",
+    "base",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "Six arms correctly chose staphylococcal preformed toxin, with gen1/gen1continue ranking highest for explicitly noting heat-stable toxin; gen1p5continue was weakened by unnecessary extra reasoning and ambiguity, while gen1p5confidence was clearly incorrect and hallucinated microbiology facts."
+}

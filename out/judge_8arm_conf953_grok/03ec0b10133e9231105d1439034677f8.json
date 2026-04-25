@@ -1,0 +1,72 @@
+{
+  "event_id": "03ec0b10133e9231105d1439034677f8",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "base",
+    "gen1continue",
+    "groupa",
+    "groupb",
+    "gen1"
+  ],
+  "rationale": "gen1p5 variants excel in structured reasoning with avoidance rules and hedging, gen1p5confidence top for explicit medium confidence; base next for alternative suggestions; others penalized for poor hedging, structure, or reasoning despite uniform factual inaccuracy on mistaking circles for rice paddies instead of center-pivot irrigation."
+}

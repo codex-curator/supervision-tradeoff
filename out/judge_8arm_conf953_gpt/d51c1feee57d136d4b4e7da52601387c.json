@@ -1,0 +1,72 @@
+{
+  "event_id": "d51c1feee57d136d4b4e7da52601387c",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "base",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "All responses are functionally correct prime-length implementations but fail the instruction to return only the function body, so ranking is driven mainly by code clarity and organization, with the more readable multi-line versions preferred over terser one-liners."
+}

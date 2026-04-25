@@ -1,0 +1,72 @@
+{
+  "event_id": "67d6eb887facd079451afa8cf7c23aa0",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "base",
+    "groupb",
+    "groupa",
+    "gen1continue",
+    "gen1",
+    "gen1p5continue",
+    "gen1p5"
+  ],
+  "rationale": "gen1p5confidence correctly derives each leg as 8 (altitude 4√2 × √2 = 8) and computes area = 32 with clear reasoning; base is incomplete but on the right track; groupb gets the right answer but uses an incorrect property (altitude = half hypotenuse is wrong for this triangle type, though the final answer happens to be correct via a different error); gen1p5 and gen1p5continue produce contradictory or wrong final answers with confused reasoning."
+}

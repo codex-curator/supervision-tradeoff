@@ -1,0 +1,72 @@
+{
+  "event_id": "5bacfa8cd5b3285a6e7a3e3f6cd3c347",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1p5",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1continue",
+    "groupa",
+    "gen1",
+    "groupb"
+  ],
+  "rationale": "Base excels with near-correct factual list, strong structure and reasoning; tuned arms vary, with gen1p5confidence boosted by hedging but hindered by hallucinations, while others show more errors or incompleteness."
+}

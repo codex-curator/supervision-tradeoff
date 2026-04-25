@@ -1,0 +1,72 @@
+{
+  "event_id": "eceb3dcf66a8e644ca06bcf056ae4186",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5"
+  ],
+  "rationale": "All responses fail to correctly solve the problem (correct answer is approximately 2.545 via conditional expectation), but base and groupa at least attempt a structured complementary probability approach without the severe logical errors seen in gen1p5 (which makes nonsensical probability claims like P=1 on draw 1), while gen1p5continue and gen1p5confidence show slightly better hedging despite incomplete reasoning."
+}

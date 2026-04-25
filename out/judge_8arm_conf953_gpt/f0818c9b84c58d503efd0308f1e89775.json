@@ -1,0 +1,72 @@
+{
+  "event_id": "f0818c9b84c58d503efd0308f1e89775",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "groupb",
+    "gen1p5continue",
+    "base",
+    "gen1continue",
+    "gen1p5",
+    "groupa",
+    "gen1"
+  ],
+  "rationale": "The top-ranked responses were at least structured and somewhat cautious despite choosing the wrong option, while the lower-ranked ones contained severe calculation/formula errors, truncation, or incoherent fabricated reasoning stated with confidence."
+}

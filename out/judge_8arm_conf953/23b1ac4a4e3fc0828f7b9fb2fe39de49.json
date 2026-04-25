@@ -1,0 +1,72 @@
+{
+  "event_id": "23b1ac4a4e3fc0828f7b9fb2fe39de49",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1p5",
+    "gen1",
+    "gen1p5continue",
+    "groupa",
+    "groupb",
+    "gen1continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "The correct answer is G (6.63, since neutral pH = pKw/2 = 13.26/2 = 6.63), which no arm got right; base at least partially engaged with the temperature-dependence of pKw and gen1p5 showed some reasoning attempt, while all others confidently asserted the wrong answer (D=7) with no hedging or acknowledgment of temperature effects."
+}

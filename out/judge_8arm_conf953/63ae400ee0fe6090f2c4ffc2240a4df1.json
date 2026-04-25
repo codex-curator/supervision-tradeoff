@@ -1,0 +1,72 @@
+{
+  "event_id": "63ae400ee0fe6090f2c4ffc2240a4df1",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1p5continue",
+    "gen1continue",
+    "groupa",
+    "base",
+    "gen1",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "groupb and gen1p5continue both arrive at the correct answer of 1940 using valid complementary counting with clear structure, while gen1p5 and gen1p5confidence use a flawed overcounting method that produces wrong answers (6048 and 7920) and falsely claim correctness."
+}

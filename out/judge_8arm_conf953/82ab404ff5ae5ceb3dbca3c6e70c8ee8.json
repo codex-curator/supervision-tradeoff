@@ -1,0 +1,72 @@
+{
+  "event_id": "82ab404ff5ae5ceb3dbca3c6e70c8ee8",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "base",
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5confidence",
+    "gen1p5continue"
+  ],
+  "rationale": "The incomplete responses (groupb best structured) are all on the correct methodological path, while the three completed responses all arrive at the wrong answer (a²=81 instead of 17) due to derivative errors or wrong problem formulation, making them strictly worse despite being complete."
+}

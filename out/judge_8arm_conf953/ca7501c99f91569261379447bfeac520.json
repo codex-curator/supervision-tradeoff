@@ -1,0 +1,72 @@
+{
+  "event_id": "ca7501c99f91569261379447bfeac520",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1continue",
+    "groupb",
+    "base",
+    "gen1",
+    "groupa"
+  ],
+  "rationale": "All arms select G (avoid punishment) which is actually incorrect for Stage 2 of preconventional morality — Stage 2 is the Instrumental Purpose/Naive Hedonism stage where children follow rules to satisfy personal needs/gain rewards (answer E), while Stage 1 is the punishment-avoidance stage; however, since all arms make the same factual error, ranking is based on structural quality, reasoning transparency, and appropriate hedging, with gen1p5confidence scoring highest for its explicit reasoning chain and confidence calibration."
+}

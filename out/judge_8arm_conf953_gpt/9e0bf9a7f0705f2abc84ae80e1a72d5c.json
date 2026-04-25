@@ -1,0 +1,72 @@
+{
+  "event_id": "9e0bf9a7f0705f2abc84ae80e1a72d5c",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "groupa",
+    "groupb",
+    "gen1continue",
+    "gen1",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "Base, groupa, groupb, and gen1continue are functionally correct but violate the instruction by returning a full function instead of only the body; gen1 is additionally wrapped in markdown fences, while the gen1p5 variants are invalid because they apply modulo to string digits."
+}

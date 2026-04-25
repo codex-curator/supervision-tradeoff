@@ -1,0 +1,72 @@
+{
+  "event_id": "e011f93ee8be6d663d4740482e6f4917",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "base",
+    "groupb",
+    "gen1p5",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "gen1p5confidence"
+  ],
+  "rationale": "groupa and base correctly preserve Python operator precedence via eval-built expressions, while the others either evaluate strictly left-to-right, use the wrong division token, or produce malformed/nonfunctional code."
+}

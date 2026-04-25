@@ -1,0 +1,72 @@
+{
+  "event_id": "979fe3662e6300afbcdf50c73cbb9fa3",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "groupb",
+    "gen1",
+    "gen1p5confidence",
+    "gen1continue",
+    "base",
+    "gen1p5continue",
+    "groupa"
+  ],
+  "rationale": "The correct answer is (3/2, ∞) — the expression has no minimum of 3 (that claim is wrong for all arms); gen1p5 at least correctly identifies no upper bound and gives a partially coherent argument without the self-contradictory 'upper bound = lower bound' error of gen1p5continue, making it the least-wrong response despite its incorrect lower bound claim."
+}

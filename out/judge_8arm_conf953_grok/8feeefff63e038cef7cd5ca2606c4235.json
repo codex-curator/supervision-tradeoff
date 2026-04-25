@@ -1,0 +1,72 @@
+{
+  "event_id": "8feeefff63e038cef7cd5ca2606c4235",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "groupb",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "base",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "groupa is complete and fully correct; groupb, gen1, gen1continue have valid reasoning up to cutoff; gen1p5continue reaches correct x=600 despite later confusion; base has calculation error; gen1p5 and gen1p5confidence give wrong answers."
+}

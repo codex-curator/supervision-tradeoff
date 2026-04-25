@@ -1,0 +1,72 @@
+{
+  "event_id": "9b6fae8bb4c8bc37b858faad4c19aa01",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1",
+    "groupb",
+    "groupa",
+    "gen1p5continue",
+    "gen1continue",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "All arms selected the correct answer C, but the best responses were concise, directly justified, and avoided unsupported extra theoretical claims or unnecessary scaffold text that reduced compliance and introduced minor hallucination risk."
+}

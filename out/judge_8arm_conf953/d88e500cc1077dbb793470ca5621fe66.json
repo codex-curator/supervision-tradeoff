@@ -1,0 +1,72 @@
+{
+  "event_id": "d88e500cc1077dbb793470ca5621fe66",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "gen1continue",
+    "base",
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5",
+    "groupa",
+    "groupb"
+  ],
+  "rationale": "All arms incorrectly select A (60 days) when the correct answer under FRCP 38(b) is D (14 days after the last pleading directed to the issue, which corresponds to the close of pleadings), but gen1p5continue and gen1continue provide the most accurate and coherent reasoning about FRCP 38 while groupb and groupa introduce the most egregious fabricated specifics (60-day and 70-day deadlines)."
+}

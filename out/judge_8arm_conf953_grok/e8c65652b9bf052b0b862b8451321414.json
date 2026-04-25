@@ -1,0 +1,72 @@
+{
+  "event_id": "e8c65652b9bf052b0b862b8451321414",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "base",
+    "gen1continue",
+    "gen1p5",
+    "gen1p5continue",
+    "groupa",
+    "gen1",
+    "gen1p5confidence"
+  ],
+  "rationale": "groupb best handles comma-separation, whitespace, and errors with abs for robustness; base close with flexible regex and exception skipping; gen1continue has strong regex with signs; others limited by regex missing formats or wrong output."
+}

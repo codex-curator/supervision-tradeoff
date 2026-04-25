@@ -1,0 +1,72 @@
+{
+  "event_id": "42041713a90b9731f69278b8b62a0e13",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1continue",
+    "gen1",
+    "groupb",
+    "groupa",
+    "base"
+  ],
+  "rationale": "The ORPO models successfully synthesize the intervention plan into a concise format that addresses all prompt requirements (what to turn off, audit, metrics, and completion criteria), whereas the other models generate verbose lists that truncate prematurely before answering the full prompt."
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "a26b4fe6be9942f683cce4cb01a85fe3",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 5,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "groupb",
+    "base",
+    "gen1p5confidence",
+    "gen1p5",
+    "groupa",
+    "gen1p5continue",
+    "gen1"
+  ],
+  "rationale": "gen1continue, groupb, and base deliver precise correct formulas and calculations without errors, outperforming others with hallucinations, invalid reasoning chains, or fabricated computations."
+}

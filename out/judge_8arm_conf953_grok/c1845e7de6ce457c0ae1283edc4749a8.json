@@ -1,0 +1,72 @@
+{
+  "event_id": "c1845e7de6ce457c0ae1283edc4749a8",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "base",
+    "gen1",
+    "gen1continue",
+    "gen1p5continue",
+    "groupa",
+    "groupb",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "Top-ranked arms provide complete, consistent, correct reasoning with explicit final answer of 9; groupa penalized slightly for abrupt cutoff; groupb for lacking computation; gen1p5* for inconsistent wrong proportionality formulas despite correct final computation."
+}

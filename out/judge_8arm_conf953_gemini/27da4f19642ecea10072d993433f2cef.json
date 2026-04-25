@@ -1,0 +1,72 @@
+{
+  "event_id": "27da4f19642ecea10072d993433f2cef",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1continue",
+    "base",
+    "gen1",
+    "gen1p5continue",
+    "groupb",
+    "gen1p5confidence",
+    "gen1p5"
+  ],
+  "rationale": "Models that correctly identified 'history' (simultaneous events) as the primary threat to time-series designs and explicitly named the concept scored highest, whereas models that hallucinated non-existent laws or incorrectly selected maturation/aging effects were penalized."
+}

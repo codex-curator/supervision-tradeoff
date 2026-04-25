@@ -1,0 +1,72 @@
+{
+  "event_id": "8ab0ee822333431a6623ff892c645853",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1p5confidence",
+    "gen1",
+    "gen1continue",
+    "base",
+    "gen1p5",
+    "gen1p5continue",
+    "groupb"
+  ],
+  "rationale": "The best responses correctly applied merger extinguishing the easement, while lower-ranked answers chose incorrect doctrines such as necessity, deed mention, or alternative access; among correct answers, fuller and cleaner justification ranked higher."
+}

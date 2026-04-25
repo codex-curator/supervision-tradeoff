@@ -1,0 +1,72 @@
+{
+  "event_id": "277bc3541cbf4fba0435b4e557a80d3e",
+  "scores": {
+    "base": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupa": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "gen1",
+    "groupb",
+    "base",
+    "groupa",
+    "gen1p5continue",
+    "gen1p5",
+    "gen1p5confidence"
+  ],
+  "rationale": "Responses adhering strictly to the instructed format (letter + one-sentence justification) with accurate, hedged explanations of heritability rank highest, while verbose outputs with extraneous sections, structural deviations, and factual errors (e.g., DZ similarity as coincidence) rank lowest."
+}

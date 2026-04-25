@@ -1,0 +1,72 @@
+{
+  "event_id": "df14613626c57365cd1103d6a81a85e4",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1p5",
+    "base",
+    "gen1continue",
+    "groupa",
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5continue"
+  ],
+  "rationale": "groupb and gen1p5 are the strongest because they correctly expand and match key coefficients despite truncation, base and gen1continue are partially correct but incomplete, groupa and gen1 contain substantive coefficient errors, and gen1p5confidence/gen1p5continue confidently derive incorrect equations and answers."
+}

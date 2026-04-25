@@ -1,0 +1,72 @@
+{
+  "event_id": "05a3bbbb9c671b008a745a12ed425fb3",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "gen1p5confidence",
+    "groupb",
+    "gen1",
+    "base",
+    "gen1continue",
+    "groupa",
+    "gen1p5continue"
+  ],
+  "rationale": "gen1p5 and gen1p5confidence top the ranking with perfect scores across dimensions due to accurate, hallucination-free semiotic analysis with strong reasoning and structure, followed closely by groupb's insightful explanation, while others suffer from factual errors, hallucinations, or incompleteness."
+}

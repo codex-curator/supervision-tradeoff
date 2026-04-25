@@ -1,0 +1,72 @@
+{
+  "event_id": "5a44e6ecfe0836b3d3e8b17114ed99a7",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "base",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5",
+    "groupb"
+  ],
+  "rationale": "groupa, gen1, and gen1continue provide coherent, fully vegan/gluten-free/nut-free menus with reasonable shopping lists and no major hallucinations, while groupb fails by including burrata (not vegan) and chocolate lava cake without proper vegan/gluten-free verification, and the gen1p5 variants produce fragmented, self-contradictory outputs with avoidance-rule boilerplate that undermines usability."
+}

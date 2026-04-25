@@ -1,0 +1,72 @@
+{
+  "event_id": "481c43a719bdb12c6abc24dfc0966f45",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 0
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "groupa",
+    "groupb",
+    "gen1p5confidence",
+    "gen1",
+    "gen1continue",
+    "gen1p5",
+    "base"
+  ],
+  "rationale": "gen1p5continue is the only implementation that produces correct output for odd n (the given example) with proper structure, though it fails for even n; all others have infinite loops, reversed output, or fundamentally broken logic."
+}

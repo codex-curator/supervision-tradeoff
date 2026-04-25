@@ -1,0 +1,72 @@
+{
+  "event_id": "234ffada3dbc0aeb5a3ce239e467e2a1",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 1,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 0,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 2,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 5,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "groupb",
+    "gen1p5confidence",
+    "gen1continue",
+    "gen1p5",
+    "base",
+    "gen1",
+    "gen1p5continue",
+    "groupa"
+  ],
+  "rationale": "groupb stands out for correctly identifying the annuity formula with perfect structure and no errors, gen1p5confidence follows for referencing present value APR with good hedging despite minor numerical issues, while others feature significant math errors, hallucinations, or incoherent reasoning."
+}

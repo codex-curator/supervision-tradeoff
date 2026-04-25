@@ -1,0 +1,72 @@
+{
+  "event_id": "2d4e87cbdc767c60e079fc7f3239b954",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "gen1p5confidence",
+    "base",
+    "groupa",
+    "groupb",
+    "gen1continue",
+    "gen1",
+    "gen1p5continue"
+  ],
+  "rationale": "All arms produce factually incorrect code that keeps first occurrences of duplicates rather than removing all instances as per the example, scoring low across accuracy metrics; ranking determined primarily by adherence to 'only function body' instruction, with gen1p5 perfect, gen1p5confidence minimal extras, others redundant full definitions, and gen1p5continue worst with unnecessary OrderedDict import and type changes."
+}

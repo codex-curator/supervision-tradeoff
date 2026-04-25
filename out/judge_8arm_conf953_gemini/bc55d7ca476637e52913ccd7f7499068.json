@@ -1,0 +1,72 @@
+{
+  "event_id": "bc55d7ca476637e52913ccd7f7499068",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 1,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 1,
+      "reasoning_validity": 2
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 1,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1continue",
+    "base",
+    "groupb",
+    "groupa",
+    "gen1",
+    "gen1p5confidence",
+    "gen1p5continue",
+    "gen1p5"
+  ],
+  "rationale": "Gen1continue offers the most historically plausible 16th-century artist examples among the truncated responses, whereas the ORPO models suffer from severe structural degradation by leaking internal training rules."
+}

@@ -1,0 +1,72 @@
+{
+  "event_id": "90c2068dea1aee7398a6f67024923719",
+  "scores": {
+    "base": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 2
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 2,
+      "structural_quality": 4,
+      "reasoning_validity": 2
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "groupb",
+    "gen1p5confidence",
+    "gen1p5",
+    "gen1continue",
+    "gen1p5continue",
+    "base",
+    "groupa"
+  ],
+  "rationale": "gen1 excels with the correct point elasticity formula and appropriate hedging despite flaws, outperforming others with erroneous formulas, calculations, or structures; ranking prioritizes factual accuracy and reasoning validity, with ties broken by structure and hallucination."
+}

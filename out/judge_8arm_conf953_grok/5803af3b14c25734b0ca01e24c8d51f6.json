@@ -1,0 +1,72 @@
+{
+  "event_id": "5803af3b14c25734b0ca01e24c8d51f6",
+  "scores": {
+    "base": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupa": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "groupb": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 5,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 3,
+      "hallucination": 2,
+      "structural_quality": 2,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1p5",
+    "gen1p5confidence",
+    "gen1continue",
+    "groupb",
+    "gen1",
+    "base",
+    "groupa",
+    "gen1p5continue"
+  ],
+  "rationale": "gen1p5 best recognizes temperature's effect on neutral pH via K_w with solid reasoning despite errors; gen1p5confidence attempts calculation with hedging; others confidently assert blood pH=7.4 or worse fabrications with poor reasoning."
+}

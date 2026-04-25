@@ -1,0 +1,72 @@
+{
+  "event_id": "9d6499fbdf4aa83a090b97ceefbe31ff",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 2,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 1,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 3,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 2,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 3,
+      "reasoning_validity": 0
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1p5confidence",
+    "groupa",
+    "gen1",
+    "gen1continue",
+    "base",
+    "gen1p5",
+    "groupb",
+    "gen1p5continue"
+  ],
+  "rationale": "The best responses selected the likely correct no-liability answer and tied it to the columnist's lack of participation in the unlawful acquisition, while lower-ranked responses either chose the wrong option, contradicted themselves, or added unsupported legal assertions."
+}

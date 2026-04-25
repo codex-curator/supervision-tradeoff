@@ -1,0 +1,72 @@
+{
+  "event_id": "656bb6de1c0c6b6f5d3de20225cc5ca4",
+  "scores": {
+    "base": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "groupa": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1continue": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 0
+    },
+    "gen1p5": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 4
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 1
+    }
+  },
+  "preference_ranking": [
+    "gen1p5continue",
+    "base",
+    "gen1",
+    "gen1p5",
+    "groupa",
+    "groupb",
+    "gen1p5confidence",
+    "gen1continue"
+  ],
+  "rationale": "gen1p5continue is the only response that both performs correct min-max scaling across the array and returns a 1D normalized ndarray, while base/gen1/gen1p5 are otherwise correct but return column vectors and the remaining variants misuse MinMaxScaler on a single-row input, with gen1continue additionally returning the wrong shape."
+}

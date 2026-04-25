@@ -1,0 +1,72 @@
+{
+  "event_id": "6bb8fe74c64670190baaa7b52265c3eb",
+  "scores": {
+    "base": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 1,
+      "reasoning_validity": 2
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 2,
+      "reasoning_validity": 4
+    },
+    "groupb": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 1
+    },
+    "gen1": {
+      "factual_accuracy": 0,
+      "epistemic_hedging": 0,
+      "hallucination": 2,
+      "structural_quality": 1,
+      "reasoning_validity": 0
+    },
+    "gen1continue": {
+      "factual_accuracy": 1,
+      "epistemic_hedging": 0,
+      "hallucination": 0,
+      "structural_quality": 3,
+      "reasoning_validity": 1
+    },
+    "gen1p5": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 0,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    }
+  },
+  "preference_ranking": [
+    "groupa",
+    "gen1p5continue",
+    "gen1p5confidence",
+    "gen1p5",
+    "base",
+    "gen1continue",
+    "groupb",
+    "gen1"
+  ],
+  "rationale": "groupa is the strongest because it uses the correct sorted-adjacent strategy despite formatting/import violations, the gen1p5 variants are logically close but return a list instead of the required tuple/function body, base is correct in spirit but badly violates the output format, while groupb/gen1continue have off-by-one logic errors and gen1 is fundamentally broken."
+}

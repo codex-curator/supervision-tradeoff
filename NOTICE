@@ -1,0 +1,56 @@
+Supervision Tradeoff — Reproducibility Code and Data
+====================================================
+
+Copyright 2026 Tad MacPherson, Metavolve Labs Research Division.
+
+This product includes software developed by Tad MacPherson and contributors,
+licensed under the Apache License Version 2.0 (see LICENSE-CODE).
+
+Data files (corpus JSONLs, judgment JSONs, aggregate metrics, model outputs)
+are licensed under Creative Commons Attribution 4.0 International (see LICENSE-DATA).
+
+ADAPTER WEIGHTS (NOT IN THIS REPOSITORY)
+========================================
+
+The 8 LoRA adapters and 6 Round-2 seed-replicated adapters fine-tuned in this
+work derive from Meta's Llama 3.2 11B Vision-Instruct model and are governed
+by the Llama Community License Agreement:
+
+  https://llama.meta.com/llama3_2/license/
+
+The adapters themselves are released separately at:
+
+  https://huggingface.co/Metavolve-Labs/supervision-tradeoff-adapters
+  (URL is forthcoming; see CITATION.cff for the canonical Zenodo DOI)
+
+THIRD-PARTY DEPENDENCIES
+========================
+
+Reproducing the experiment requires the following third-party libraries
+(see requirements.txt for exact versions):
+
+  - PyTorch (BSD-3-Clause)
+  - Transformers, peft, trl, datasets (Apache 2.0) — Hugging Face
+  - Unsloth (Apache 2.0)
+  - bitsandbytes (MIT)
+  - SymPy (BSD-3-Clause)
+  - evalplus (Apache 2.0) — for HumanEval+ canonical test harness
+  - google-cloud-aiplatform (Apache 2.0)
+  - google-cloud-storage (Apache 2.0)
+  - openai (Apache 2.0)
+  - anthropic (MIT)
+  - scipy, numpy, pandas (BSD-3-Clause)
+
+Judge-panel evaluation uses commercial APIs from Anthropic (Claude Sonnet 4.6),
+Google Cloud (Gemini 3.1 Pro via Vertex AI), OpenAI (GPT-5.4), and xAI (Grok-4-1).
+Judge-prompt text is included in the analysis/ directory as part of the
+release; judgment JSONs (873 events × 4 judges) are bundled in out/judge_8arm_conf953*/
+under CC BY 4.0.
+
+CONTACT
+=======
+
+Tad MacPherson <research@metavolvelabsinc.com>
+ORCID: https://orcid.org/0009-0002-8659-7479
+Repository: https://github.com/codex-curator/supervision-tradeoff
+Paper DOI:  https://doi.org/10.5281/zenodo.19748277

@@ -1,0 +1,11 @@
+# Pinned for reproducibility. Matches the original CN experiment stack.
+transformers==4.46.3
+peft>=0.18.1
+accelerate==1.1.1
+bitsandbytes==0.44.1
+sentencepiece==0.2.0
+protobuf==5.28.3
+google-cloud-storage==2.18.2
+huggingface-hub==0.26.2
+tqdm==4.66.5
+pillow==10.4.0

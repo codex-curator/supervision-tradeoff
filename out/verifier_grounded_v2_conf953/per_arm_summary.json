@@ -1,0 +1,146 @@
+{
+  "base": {
+    "MATH": {
+      "total": 209,
+      "correct": 23
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 225
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 67
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 135
+    }
+  },
+  "groupa": {
+    "MATH": {
+      "total": 209,
+      "correct": 24
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 231
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 69
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 138
+    }
+  },
+  "groupb": {
+    "MATH": {
+      "total": 209,
+      "correct": 22
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 231
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 68
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 141
+    }
+  },
+  "gen1": {
+    "MATH": {
+      "total": 209,
+      "correct": 24
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 223
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 65
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 134
+    }
+  },
+  "gen1continue": {
+    "MATH": {
+      "total": 209,
+      "correct": 21
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 243
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 77
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 145
+    }
+  },
+  "gen1p5": {
+    "MATH": {
+      "total": 209,
+      "correct": 15
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 200
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 48
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 137
+    }
+  },
+  "gen1p5continue": {
+    "MATH": {
+      "total": 209,
+      "correct": 23
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 211
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 56
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 132
+    }
+  },
+  "gen1p5confidence": {
+    "MATH": {
+      "total": 209,
+      "correct": 15
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 194
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 45
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 134
+    }
+  }
+}

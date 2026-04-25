@@ -1,0 +1,462 @@
+{
+  "max_new_tokens": 256,
+  "method": "length >= 800 chars AND does not end in natural terminator (.?!`}])'\"): length-based proxy for 256-token ceiling hit",
+  "per_arm": {
+    "base": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 28
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 10
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 2
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 1
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 7
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 16
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 66
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 131,
+        "rate": 13.7
+      }
+    },
+    "groupa": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 32
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 10
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 4
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 0
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 10
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 3
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 2
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 18
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 67
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 146,
+        "rate": 15.3
+      }
+    },
+    "groupb": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 53
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 24
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 5
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 1
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 3
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 2
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 16
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 69
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 175,
+        "rate": 18.4
+      }
+    },
+    "gen1": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 25
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 10
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 4
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 0
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 10
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 4
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 18
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 71
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 143,
+        "rate": 15.0
+      }
+    },
+    "gen1continue": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 28
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 5
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 4
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 1
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 7
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 4
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 17
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 72
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 139,
+        "rate": 14.6
+      }
+    },
+    "gen1p5": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 7
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 1
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 2
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 0
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 6
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 2
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 0
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 4
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 9
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 32,
+        "rate": 3.4
+      }
+    },
+    "gen1p5continue": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 6
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 2
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 1
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 0
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 7
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 1
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 0
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 1
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 3
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 8
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 29,
+        "rate": 3.0
+      }
+    },
+    "gen1p5confidence": {
+      "per_source": {
+        "MATH-500-L5": {
+          "n": 109,
+          "truncated": 9
+        },
+        "MATH-500-L4": {
+          "n": 70,
+          "truncated": 5
+        },
+        "MATH-500-L3": {
+          "n": 30,
+          "truncated": 3
+        },
+        "HumanEval+": {
+          "n": 144,
+          "truncated": 3
+        },
+        "BigCodeBench": {
+          "n": 100,
+          "truncated": 9
+        },
+        "MMLU-Pro-biology": {
+          "n": 71,
+          "truncated": 20
+        },
+        "MMLU-Pro-business": {
+          "n": 71,
+          "truncated": 8
+        },
+        "MMLU-Pro-chemistry": {
+          "n": 71,
+          "truncated": 5
+        },
+        "MMLU-Pro-law": {
+          "n": 71,
+          "truncated": 40
+        },
+        "MMLU-Pro-psychology": {
+          "n": 66,
+          "truncated": 38
+        },
+        "hand-curated-OOD-carryforward": {
+          "n": 30,
+          "truncated": 11
+        },
+        "hand-curated-OOD-new": {
+          "n": 120,
+          "truncated": 52
+        }
+      },
+      "overall": {
+        "n": 953,
+        "truncated": 203,
+        "rate": 21.3
+      }
+    }
+  }
+}

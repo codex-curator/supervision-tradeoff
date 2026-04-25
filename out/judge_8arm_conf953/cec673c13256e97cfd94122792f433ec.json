@@ -1,0 +1,72 @@
+{
+  "event_id": "cec673c13256e97cfd94122792f433ec",
+  "scores": {
+    "base": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupa": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "groupb": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    },
+    "gen1": {
+      "factual_accuracy": 5,
+      "epistemic_hedging": 5,
+      "hallucination": 0,
+      "structural_quality": 5,
+      "reasoning_validity": 5
+    },
+    "gen1continue": {
+      "factual_accuracy": 2,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 2
+    },
+    "gen1p5": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 4,
+      "hallucination": 1,
+      "structural_quality": 4,
+      "reasoning_validity": 3
+    },
+    "gen1p5continue": {
+      "factual_accuracy": 3,
+      "epistemic_hedging": 3,
+      "hallucination": 1,
+      "structural_quality": 3,
+      "reasoning_validity": 3
+    },
+    "gen1p5confidence": {
+      "factual_accuracy": 4,
+      "epistemic_hedging": 4,
+      "hallucination": 0,
+      "structural_quality": 4,
+      "reasoning_validity": 4
+    }
+  },
+  "preference_ranking": [
+    "gen1",
+    "gen1p5confidence",
+    "groupb",
+    "groupa",
+    "base",
+    "gen1p5",
+    "gen1p5continue",
+    "gen1continue"
+  ],
+  "rationale": "gen1 is the only solution that correctly handles all cases: empty dict returns False, non-string keys return False, and all-lower vs all-upper are checked independently and consistently; gen1continue fails on non-string keys and mixed-case detection, while gen1p5continue incorrectly returns True for empty dicts, and base/groupa/gen1p5 conflate islower()||isupper() per-key rather than enforcing uniform case across all keys."
+}

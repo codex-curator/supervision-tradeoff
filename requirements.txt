@@ -1,0 +1,14 @@
+# Edge Orchestrator (Katana) — CPU-only deps
+lancedb>=0.8.0
+sentence-transformers>=2.5.0
+rank-bm25>=0.2.2
+google-cloud-firestore>=2.15.0
+google-cloud-storage>=2.15.0
+pydantic>=2.5.0
+
+# Dual-Oracle densification (Phase B, CPU-side)
+google-genai>=0.3.0
+anthropic>=0.21.0
+
+# Training (pinned separately on the L4 VM, not installed here)
+# unsloth, torch, bitsandbytes, transformers, trl, peft

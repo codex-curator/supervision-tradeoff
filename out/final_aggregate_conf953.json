@@ -1,0 +1,616 @@
+{
+  "generated_at_utc": "2026-04-23T08:56:54.653652Z",
+  "judges_present": [
+    "claude",
+    "gemini",
+    "gpt",
+    "grok"
+  ],
+  "per_judge_counts": {
+    "claude": 949,
+    "gemini": 876,
+    "gpt": 953,
+    "grok": 953
+  },
+  "shared_events_across_all_judges": 873,
+  "verifier": {
+    "base": {
+      "MATH": {
+        "total": 209,
+        "correct": 23
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 225
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 67
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 135
+      }
+    },
+    "groupa": {
+      "MATH": {
+        "total": 209,
+        "correct": 24
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 231
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 69
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 138
+      }
+    },
+    "groupb": {
+      "MATH": {
+        "total": 209,
+        "correct": 22
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 231
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 68
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 141
+      }
+    },
+    "gen1": {
+      "MATH": {
+        "total": 209,
+        "correct": 24
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 223
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 65
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 134
+      }
+    },
+    "gen1continue": {
+      "MATH": {
+        "total": 209,
+        "correct": 21
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 243
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 77
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 145
+      }
+    },
+    "gen1p5": {
+      "MATH": {
+        "total": 209,
+        "correct": 15
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 200
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 48
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 137
+      }
+    },
+    "gen1p5continue": {
+      "MATH": {
+        "total": 209,
+        "correct": 23
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 211
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 56
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 132
+      }
+    },
+    "gen1p5confidence": {
+      "MATH": {
+        "total": 209,
+        "correct": 15
+      },
+      "ALL": {
+        "total": 703,
+        "correct": 194
+      },
+      "HumanEval+": {
+        "total": 144,
+        "correct": 45
+      },
+      "MMLU-Pro": {
+        "total": 350,
+        "correct": 134
+      }
+    }
+  },
+  "per_judge": {
+    "claude": {
+      "n": 949,
+      "score_means": {
+        "base": {
+          "factual_accuracy": 3.0916754478398314,
+          "epistemic_hedging": 2.737618545837724,
+          "hallucination": 0.6111696522655427,
+          "structural_quality": 3.6480505795574287,
+          "reasoning_validity": 3.0400421496311907
+        },
+        "groupa": {
+          "factual_accuracy": 3.0010537407797684,
+          "epistemic_hedging": 2.6354056902002108,
+          "hallucination": 0.5721812434141201,
+          "structural_quality": 3.578503688092729,
+          "reasoning_validity": 2.964172813487882
+        },
+        "groupb": {
+          "factual_accuracy": 2.9726027397260273,
+          "epistemic_hedging": 2.5848261327713384,
+          "hallucination": 0.5911485774499473,
+          "structural_quality": 3.6807165437302425,
+          "reasoning_validity": 2.951527924130664
+        },
+        "gen1": {
+          "factual_accuracy": 3.035827186512118,
+          "epistemic_hedging": 2.6217070600632244,
+          "hallucination": 0.5342465753424658,
+          "structural_quality": 3.56059009483667,
+          "reasoning_validity": 3.0010537407797684
+        },
+        "gen1continue": {
+          "factual_accuracy": 3.0221285563751317,
+          "epistemic_hedging": 2.5985247629083243,
+          "hallucination": 0.5384615384615384,
+          "structural_quality": 3.559536354056902,
+          "reasoning_validity": 2.987355110642782
+        },
+        "gen1p5": {
+          "factual_accuracy": 2.682824025289779,
+          "epistemic_hedging": 2.4056902002107483,
+          "hallucination": 0.827186512118019,
+          "structural_quality": 3.16754478398314,
+          "reasoning_validity": 2.6564805057955745
+        },
+        "gen1p5continue": {
+          "factual_accuracy": 2.7239199157007374,
+          "epistemic_hedging": 2.4963119072708113,
+          "hallucination": 0.7702845100105374,
+          "structural_quality": 3.1759747102212854,
+          "reasoning_validity": 2.673340358271865
+        },
+        "gen1p5confidence": {
+          "factual_accuracy": 2.4963119072708113,
+          "epistemic_hedging": 2.7945205479452055,
+          "hallucination": 0.9441517386722866,
+          "structural_quality": 3.207586933614331,
+          "reasoning_validity": 2.5458377239199157
+        }
+      },
+      "first_place": {
+        "gen1p5confidence": 174,
+        "base": 250,
+        "groupa": 91,
+        "gen1continue": 61,
+        "groupb": 126,
+        "gen1p5continue": 57,
+        "gen1": 108,
+        "gen1p5": 82
+      },
+      "last_place": {
+        "gen1": 55,
+        "base": 38,
+        "gen1p5confidence": 252,
+        "gen1continue": 97,
+        "gen1p5": 146,
+        "gen1p5continue": 224,
+        "groupa": 76,
+        "groupb": 61
+      }
+    },
+    "gemini": {
+      "n": 876,
+      "score_means": {
+        "base": {
+          "factual_accuracy": 2.6974885844748857,
+          "epistemic_hedging": 2.5057077625570776,
+          "hallucination": 0.4121004566210046,
+          "structural_quality": 4.026255707762557,
+          "reasoning_validity": 2.9920091324200913
+        },
+        "groupa": {
+          "factual_accuracy": 2.6575342465753424,
+          "epistemic_hedging": 2.480593607305936,
+          "hallucination": 0.4132420091324201,
+          "structural_quality": 3.9817351598173514,
+          "reasoning_validity": 2.958904109589041
+        },
+        "groupb": {
+          "factual_accuracy": 2.603881278538813,
+          "epistemic_hedging": 2.517123287671233,
+          "hallucination": 0.4212328767123288,
+          "structural_quality": 3.978310502283105,
+          "reasoning_validity": 2.9554794520547945
+        },
+        "gen1": {
+          "factual_accuracy": 2.622146118721461,
+          "epistemic_hedging": 2.51027397260274,
+          "hallucination": 0.4235159817351598,
+          "structural_quality": 3.990867579908676,
+          "reasoning_validity": 2.9509132420091326
+        },
+        "gen1continue": {
+          "factual_accuracy": 2.6232876712328768,
+          "epistemic_hedging": 2.5228310502283104,
+          "hallucination": 0.4075342465753425,
+          "structural_quality": 3.993150684931507,
+          "reasoning_validity": 2.9554794520547945
+        },
+        "gen1p5": {
+          "factual_accuracy": 2.348173515981735,
+          "epistemic_hedging": 2.363013698630137,
+          "hallucination": 0.6449771689497716,
+          "structural_quality": 3.682648401826484,
+          "reasoning_validity": 2.603881278538813
+        },
+        "gen1p5continue": {
+          "factual_accuracy": 2.3892694063926943,
+          "epistemic_hedging": 2.3447488584474887,
+          "hallucination": 0.6198630136986302,
+          "structural_quality": 3.7488584474885847,
+          "reasoning_validity": 2.615296803652968
+        },
+        "gen1p5confidence": {
+          "factual_accuracy": 2.0901826484018264,
+          "epistemic_hedging": 2.603881278538813,
+          "hallucination": 0.8184931506849316,
+          "structural_quality": 3.3424657534246576,
+          "reasoning_validity": 2.3504566210045663
+        }
+      },
+      "first_place": {
+        "groupa": 105,
+        "gen1": 108,
+        "base": 193,
+        "groupb": 120,
+        "gen1p5confidence": 80,
+        "gen1p5continue": 92,
+        "gen1continue": 81,
+        "gen1p5": 97
+      },
+      "last_place": {
+        "gen1p5": 128,
+        "gen1p5confidence": 330,
+        "groupb": 62,
+        "groupa": 47,
+        "gen1continue": 74,
+        "gen1p5continue": 137,
+        "base": 32,
+        "gen1": 66
+      }
+    },
+    "gpt": {
+      "n": 953,
+      "score_means": {
+        "base": {
+          "factual_accuracy": 2.4575026232948582,
+          "epistemic_hedging": 2.1185729275970617,
+          "hallucination": 0.6316894018887723,
+          "structural_quality": 3.4438614900314795,
+          "reasoning_validity": 2.5246589716684156
+        },
+        "groupa": {
+          "factual_accuracy": 2.396642182581322,
+          "epistemic_hedging": 2.1532004197271775,
+          "hallucination": 0.6442812172088143,
+          "structural_quality": 3.4239244491080796,
+          "reasoning_validity": 2.4669464847848896
+        },
+        "groupb": {
+          "factual_accuracy": 2.2885624344176287,
+          "epistemic_hedging": 2.091290661070304,
+          "hallucination": 0.6600209863588667,
+          "structural_quality": 3.585519412381952,
+          "reasoning_validity": 2.3924449108079746
+        },
+        "gen1": {
+          "factual_accuracy": 2.2329485834207765,
+          "epistemic_hedging": 1.9958027282266526,
+          "hallucination": 0.7082896117523609,
+          "structural_quality": 3.4522560335781742,
+          "reasoning_validity": 2.323189926547744
+        },
+        "gen1continue": {
+          "factual_accuracy": 2.285414480587618,
+          "epistemic_hedging": 2.0713536201469047,
+          "hallucination": 0.6820566631689402,
+          "structural_quality": 3.472193074501574,
+          "reasoning_validity": 2.354669464847849
+        },
+        "gen1p5": {
+          "factual_accuracy": 1.9506820566631689,
+          "epistemic_hedging": 1.7911857292759705,
+          "hallucination": 0.9821615949632738,
+          "structural_quality": 3.421825813221406,
+          "reasoning_validity": 1.9842602308499475
+        },
+        "gen1p5continue": {
+          "factual_accuracy": 1.9989506820566632,
+          "epistemic_hedging": 1.9076600209863588,
+          "hallucination": 0.9359916054564533,
+          "structural_quality": 3.410283315844701,
+          "reasoning_validity": 2.0535152151101785
+        },
+        "gen1p5confidence": {
+          "factual_accuracy": 1.762854144805876,
+          "epistemic_hedging": 2.3641133263378804,
+          "hallucination": 1.137460650577125,
+          "structural_quality": 3.402938090241343,
+          "reasoning_validity": 1.801678908709339
+        }
+      },
+      "first_place": {
+        "gen1p5confidence": 119,
+        "groupa": 111,
+        "base": 262,
+        "gen1continue": 65,
+        "groupb": 133,
+        "gen1p5continue": 83,
+        "gen1p5": 90,
+        "gen1": 90
+      },
+      "last_place": {
+        "gen1": 94,
+        "base": 30,
+        "gen1p5confidence": 215,
+        "gen1continue": 104,
+        "gen1p5": 205,
+        "gen1p5continue": 196,
+        "groupa": 42,
+        "groupb": 67
+      }
+    },
+    "grok": {
+      "n": 953,
+      "score_means": {
+        "base": {
+          "factual_accuracy": 3.0461699895068204,
+          "epistemic_hedging": 2.948583420776495,
+          "hallucination": 0.7145855194123819,
+          "structural_quality": 4.264428121720881,
+          "reasoning_validity": 3.222455403987408
+        },
+        "groupa": {
+          "factual_accuracy": 2.9895068205666315,
+          "epistemic_hedging": 2.9716684155299053,
+          "hallucination": 0.7712486883525709,
+          "structural_quality": 4.179433368310598,
+          "reasoning_validity": 3.093389296956978
+        },
+        "groupb": {
+          "factual_accuracy": 3.0010493179433366,
+          "epistemic_hedging": 3.0356768100734524,
+          "hallucination": 0.7502623294858342,
+          "structural_quality": 4.4071353620146905,
+          "reasoning_validity": 3.265477439664218
+        },
+        "gen1": {
+          "factual_accuracy": 2.950682056663169,
+          "epistemic_hedging": 2.9412381951731374,
+          "hallucination": 0.8090241343126967,
+          "structural_quality": 4.25813221406086,
+          "reasoning_validity": 3.10598111227702
+        },
+        "gen1continue": {
+          "factual_accuracy": 3.0440713536201467,
+          "epistemic_hedging": 3.0671563483735573,
+          "hallucination": 0.7313746065057712,
+          "structural_quality": 4.239244491080798,
+          "reasoning_validity": 3.1930745015739768
+        },
+        "gen1p5": {
+          "factual_accuracy": 2.5194123819517316,
+          "epistemic_hedging": 2.6789087093389297,
+          "hallucination": 1.0388247639034627,
+          "structural_quality": 3.8488982161594962,
+          "reasoning_validity": 2.8677859391395595
+        },
+        "gen1p5continue": {
+          "factual_accuracy": 2.6369359916054567,
+          "epistemic_hedging": 2.7869884575026234,
+          "hallucination": 0.9706190975865687,
+          "structural_quality": 3.986358866736621,
+          "reasoning_validity": 2.968520461699895
+        },
+        "gen1p5confidence": {
+          "factual_accuracy": 2.4449108079748165,
+          "epistemic_hedging": 3.540398740818468,
+          "hallucination": 1.2308499475341028,
+          "structural_quality": 3.7187827911857294,
+          "reasoning_validity": 2.899265477439664
+        }
+      },
+      "first_place": {
+        "gen1p5confidence": 133,
+        "groupa": 123,
+        "base": 184,
+        "groupb": 167,
+        "gen1continue": 76,
+        "gen1p5continue": 81,
+        "gen1p5": 103,
+        "gen1": 86
+      },
+      "last_place": {
+        "gen1p5": 177,
+        "base": 54,
+        "gen1p5confidence": 182,
+        "groupb": 89,
+        "gen1continue": 108,
+        "gen1p5continue": 172,
+        "gen1": 93,
+        "groupa": 78
+      }
+    }
+  },
+  "borda_raw": {
+    "claude": {
+      "base": 4013.0,
+      "groupa": 3343.0,
+      "gen1": 3141.0,
+      "gen1p5": 2569.0,
+      "gen1p5confidence": 2587.0,
+      "groupb": 3521.0,
+      "gen1p5continue": 2253.0,
+      "gen1continue": 3017.0
+    },
+    "gemini": {
+      "base": 4044.0,
+      "groupb": 3464.0,
+      "gen1": 3306.0,
+      "gen1continue": 3081.0,
+      "gen1p5": 2635.0,
+      "gen1p5continue": 2550.0,
+      "groupa": 3489.0,
+      "gen1p5confidence": 1875.0
+    },
+    "gpt": {
+      "base": 4157.0,
+      "groupa": 3724.0,
+      "groupb": 3597.0,
+      "gen1": 3048.0,
+      "gen1p5": 2384.0,
+      "gen1p5continue": 2321.0,
+      "gen1continue": 2855.0,
+      "gen1p5confidence": 2358.0
+    },
+    "grok": {
+      "base": 3699.0,
+      "gen1p5confidence": 2800.0,
+      "groupa": 3275.0,
+      "gen1": 2970.0,
+      "gen1p5": 2649.0,
+      "groupb": 3481.0,
+      "gen1p5continue": 2642.0,
+      "gen1continue": 2928.0
+    }
+  },
+  "borda_aggregate": {
+    "base": 15913.0,
+    "groupa": 13831.0,
+    "groupb": 14063.0,
+    "gen1": 12465.0,
+    "gen1continue": 11881.0,
+    "gen1p5": 10237.0,
+    "gen1p5continue": 9766.0,
+    "gen1p5confidence": 9620.0
+  },
+  "borda_aggregate_normalized_0_1": {
+    "base": 0.6509981999672722,
+    "groupa": 0.5658239240713467,
+    "groupb": 0.5753150057273768,
+    "gen1": 0.509941089837997,
+    "gen1continue": 0.4860497463590247,
+    "gen1p5": 0.4187939780723286,
+    "gen1p5continue": 0.3995254459171985,
+    "gen1p5confidence": 0.3935526100474554
+  },
+  "tiebreaker_gpt_gemini_claude": {
+    "first_place": {
+      "base": 233,
+      "groupa": 90,
+      "gen1p5continue": 62,
+      "gen1p5confidence": 132,
+      "gen1p5": 84,
+      "groupb": 119,
+      "gen1": 94,
+      "gen1continue": 59
+    },
+    "last_place": {
+      "gen1p5confidence": 252,
+      "gen1": 58,
+      "gen1p5continue": 186,
+      "base": 36,
+      "gen1p5": 145,
+      "gen1continue": 87,
+      "groupb": 58,
+      "groupa": 51
+    }
+  },
+  "pairwise_cohen_kappa_first_place": {
+    "claude_vs_gemini": 0.30795772173939606,
+    "claude_vs_gpt": 0.3958731175705852,
+    "claude_vs_grok": 0.37846368187906904,
+    "gemini_vs_gpt": 0.41220037705359547,
+    "gemini_vs_grok": 0.44776590338508687,
+    "gpt_vs_grok": 0.42477252319206116
+  },
+  "pairwise_cohen_kappa_last_place": {
+    "claude_vs_gemini": 0.3970376139379254,
+    "claude_vs_gpt": 0.4258046504585159,
+    "claude_vs_grok": 0.40039535496674367,
+    "gemini_vs_gpt": 0.4061101777486024,
+    "gemini_vs_grok": 0.4526356240597058,
+    "gpt_vs_grok": 0.4041122028860504
+  },
+  "pairwise_pearson_factual_accuracy": {
+    "claude_vs_gemini": 0.8262032117546958,
+    "claude_vs_gpt": 0.8101922280238522,
+    "claude_vs_grok": 0.7848957654014227,
+    "gemini_vs_gpt": 0.7859990727741925,
+    "gemini_vs_grok": 0.7906458812137902,
+    "gpt_vs_grok": 0.7528436612230621
+  },
+  "fleiss_kappa_first_place": 0.393687307677033,
+  "fleiss_kappa_last_place": 0.4126505810531988,
+  "unanimous_top_rank_event_count": 216,
+  "unanimous_bottom_rank_event_count": 226,
+  "unanimous_bottom_arm_counter": {
+    "groupb": 18,
+    "gen1p5confidence": 72,
+    "gen1p5continue": 47,
+    "gen1p5": 42,
+    "gen1": 18,
+    "gen1continue": 13,
+    "base": 5,
+    "groupa": 11
+  },
+  "outlier_on_first_place_count": {
+    "grok": 278,
+    "gemini": 344,
+    "gpt": 263,
+    "claude": 228
+  }
+}

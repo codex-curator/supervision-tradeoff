@@ -1,0 +1,69 @@
+{
+  "corpus_name": "Reasoning-NEST v2 Gen-0 Pilot Corpus",
+  "version": "0.1.0-gen0",
+  "schema_version": "reasoning-nest-v2",
+  "record_count": 100,
+  "per_run_counts": {
+    "seed": 20,
+    "benchmark_v1": 25,
+    "benchmark_v2": 55
+  },
+  "error_class_distribution": {
+    "runtime_semantic_code": 27,
+    "math_logic_fallacy": 25,
+    "factual_hallucination": 20,
+    "cultural_contextual": 12,
+    "visual_perceptual": 11,
+    "multi_step_planning": 4,
+    "compiler_syntax": 1
+  },
+  "failure_mechanism_distribution": {
+    "heuristic_shortcut": 42,
+    "knowledge_overshadowing": 20,
+    "cultural_misreading": 11,
+    "constraint_omission": 9,
+    "perceptual_misclassification": 7,
+    "keyword_probability_matching": 4,
+    "inclusive_exclusive_bias": 3,
+    "syntax_interference": 3,
+    "other": 1
+  },
+  "oracle_fingerprint_example": {
+    "primary": "gemini-3.1-pro-preview@vertex",
+    "secondary": "gpt-4o@openai",
+    "consensus_method": "judge_arbitrated",
+    "consensus_score": 0.7570182737649973,
+    "judge": "claude-sonnet-4-6@anthropic"
+  },
+  "token_stats": {
+    "avg_chars": 3791,
+    "avg_tokens_approx": 947
+  },
+  "consensus_method_distribution": {
+    "judge_arbitrated": 100
+  },
+  "trust_tier_distribution": {
+    "inferred:model": 100
+  },
+  "densification_pipeline": {
+    "primary_oracle": "gemini-3.1-pro-preview (Vertex AI, global region)",
+    "secondary_oracle": "gpt-4o (OpenAI)",
+    "judge": "claude-sonnet-4-6 (Anthropic)",
+    "embedder": "sentence-transformers/all-MiniLM-L6-v2 (local, CPU)",
+    "consensus_protocol": "dual-oracle with judge arbitration on divergence_index / adjustment_formula / avoidance_rule"
+  },
+  "provenance": {
+    "organization": "Metavolve Labs, Inc.",
+    "primary_investigator": "Tad MacPherson",
+    "densified_range": "2026-04-17 to 2026-04-18",
+    "deposit_date": "2026-04-18"
+  },
+  "source_benchmarks": [
+    "Hand-crafted seed fixtures (20 events, covering 7 error classes)",
+    "SWE-bench Verified (Princeton NLP, NeurIPS 2023) — 25 events",
+    "MATH (Hendrycks et al. 2021) + GSM8K-adjacent patterns — 20 events",
+    "HaluEval 2.0 (ACL 2023) — 15 events",
+    "CounterVQA-style visual perception probes — 10 events",
+    "Cultural/art-historical curation (NEST v1 style) — 10 events"
+  ]
+}

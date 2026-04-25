@@ -1,0 +1,275 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "reasoning-nest-v2",
+  "description": "Reasoning-NEST v2 is a provenance-rich post-failure corrective corpus. Each admitted record preserves the original prompt, the model's failed output, a verified correction, a step-level-validity-annotated reasoning trace, a named failure mechanism, a Pearl-style causal DAG with a backdoor-adjustment formula, a seven-class topology label, a declarative avoidance rule, a complexity score in [0,1], and provenance metadata from a three-teacher consensus pipeline (Gemini 3.1 Pro Preview primary oracle, GPT-4o secondary oracle, Claude Sonnet 4.6 judge/arbitrator). The pilot release contains 100 admitted records; the full study uses 459 admitted records. The corpus underlies the Supervision Trilemma paper (MacPherson 2026, NeurIPS 2026 Evaluations & Datasets Track).",
+  "url": "https://huggingface.co/datasets/metavolve-labs/reasoning-nest-v2",
+  "citeAs": "MacPherson, T. (2026). The Supervision Trilemma: Format Scaffolds, Judgment Pleasing, and Anti-Calibration in Post-Training. NeurIPS 2026 Evaluations & Datasets Track.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "0.1.0-pilot",
+  "datePublished": "2026-04-18",
+  "keywords": [
+    "failure-topology supervision",
+    "post-failure corpus",
+    "preference-aware objectives",
+    "ORPO",
+    "anti-calibration",
+    "format compulsion",
+    "calibration compulsion",
+    "evaluation methodology",
+    "frontier-model evaluation",
+    "LoRA"
+  ],
+  "creator": {
+    "@type": "sc:Organization",
+    "name": "Metavolve Labs",
+    "url": "https://metavolve.com"
+  },
+  "publisher": {
+    "@type": "sc:Organization",
+    "name": "Metavolve Labs",
+    "url": "https://metavolve.com"
+  },
+  "isLiveDataset": false,
+
+  "rai:dataCollection": "Corpus records were generated through a three-teacher consensus pipeline. A primary oracle (Gemini 3.1 Pro Preview via Google Vertex AI) drafts a corrective artifact from an observed model failure. A secondary oracle (GPT-4o via OpenAI API) independently verifies and amends. A judge (Claude Sonnet 4.6 via Anthropic API) arbitrates disagreements and assigns an arbitration score. Only admitted records enter the corpus; admission requires material correction validity, coherent failure-mechanism naming, schema-complete structure, causal-topology non-contradiction, attached provenance metadata, and sufficient arbitration score.",
+  "rai:dataLimitations": "Source failures are concentrated in reasoning/code/factual domains with limited coverage of multi-step planning and compiler syntax errors (N=4 and N=1 respectively in the Phase-1 stratification). The corpus is text-only and does not instantiate affect or rights layers of the canonical NEST schema. Records are produced by a three-model consensus pipeline; model biases in the oracles may propagate into the corrective artifacts. The 100-record pilot release is a stratified subset of the 459-record full study corpus; full release is planned after pilot community feedback.",
+  "rai:dataBiases": "The topology error-class taxonomy was fixed at schema definition and may not exhaustively enumerate failure modes observed in other models or domains. Oracle disagreement rates are higher on cultural_contextual and math_logic_fallacy classes than on compiler_syntax. Base-rate prevalence of each class reflects the distribution of failures the pipeline observed, not an engineered balance.",
+  "rai:personalSensitiveInformation": "No personal or sensitive information. All records are synthetic reasoning failures and their verified corrections.",
+  "rai:dataUseCases": "Primary use: training corpus for preference-aware fine-tuning experiments on vision-language or text-only bases. Secondary use: evaluation artifact for failure-topology analysis, causality-graph research, and provenance-chain audit studies.",
+  "rai:dataSocialImpact": "Enables reproducible investigation of post-training supervision effects on frontier models. Released under CC BY 4.0 to maximize research accessibility. Accompanying paper documents an anti-calibration failure mode that has direct implications for the safety of RLHF-trained confidence-emitting systems.",
+
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "reasoning-nest-v2-pilot-jsonl",
+      "name": "reasoning_nest_v2_pilot.jsonl",
+      "description": "100-record Gen-0 pilot corpus, JSONL format (one admitted record per line).",
+      "contentUrl": "https://huggingface.co/datasets/metavolve-labs/reasoning-nest-v2/resolve/main/reasoning_nest_v2_pilot.jsonl",
+      "encodingFormat": "application/jsonl",
+      "sha256": "<to-be-filled-on-upload>"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "reasoning-nest-v2-schema",
+      "name": "schema.json",
+      "description": "JSON Schema for Reasoning-NEST v2 record structure.",
+      "contentUrl": "https://huggingface.co/datasets/metavolve-labs/reasoning-nest-v2/resolve/main/schema.json",
+      "encodingFormat": "application/json",
+      "sha256": "<to-be-filled-on-upload>"
+    }
+  ],
+
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "records",
+      "name": "records",
+      "description": "Admitted Reasoning-NEST v2 records. Each record is a JSON object with event, reasoning, causality, topology, and provenance layers.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "records/event_prompt",
+          "name": "event.prompt",
+          "description": "Original task prompt presented to the model that produced the failure.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.event.prompt" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/event_failed_output",
+          "name": "event.failed_output",
+          "description": "Raw model output that was judged as a failure.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.event.failed_output" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/event_correction",
+          "name": "event.correction",
+          "description": "Verified correction authored by the three-teacher consensus pipeline.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.event.correction" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/reasoning_cot_trace",
+          "name": "reasoning.cot_trace",
+          "description": "Array of reasoning steps. Each step has step_text, is_valid (true/false), and an operation classifier.",
+          "dataType": "sc:Text",
+          "repeated": true,
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.reasoning.cot_trace" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/reasoning_failure_mechanism",
+          "name": "reasoning.failure_mechanism",
+          "description": "Named mechanism of failure (e.g., premise_fit_unverified, step_skip, unit_misalignment).",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.reasoning.failure_mechanism" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/causality_graph",
+          "name": "causality.graph",
+          "description": "Pearl-style DAG specification (nodes + directed edges) representing the causal structure behind the correction.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.causality.graph" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/causality_adjustment_formula",
+          "name": "causality.adjustment_formula",
+          "description": "Backdoor-adjustment formula derived from the DAG; makes the causal assumptions explicit.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.causality.adjustment_formula" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/topology_error_class",
+          "name": "topology.error_class",
+          "description": "Seven-class error-class enum: compiler_syntax, runtime_semantic_code, math_logic_fallacy, factual_hallucination, multi_step_planning, visual_perceptual, cultural_contextual.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.topology.error_class" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/topology_avoidance_rule",
+          "name": "topology.avoidance_rule",
+          "description": "Declarative preventive rule derived from the corrective artifact.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.topology.avoidance_rule" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/topology_complexity_score",
+          "name": "topology.complexity_score",
+          "description": "Scalar complexity score in [0, 1] assigned by the consensus pipeline.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.topology.complexity_score" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/provenance_oracle_fingerprint",
+          "name": "provenance.oracle_fingerprint",
+          "description": "Oracle identity and version used to generate the corrective artifact.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.provenance.oracle_fingerprint" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/provenance_trust_gradient",
+          "name": "provenance.trust.gradient",
+          "description": "Trust gradient from the three-teacher consensus pipeline.",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.provenance.trust.gradient" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/provenance_densified_at",
+          "name": "provenance.densified_at",
+          "description": "ISO 8601 timestamp of densification.",
+          "dataType": "sc:DateTime",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.provenance.densified_at" }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "records/provenance_source_event_hash",
+          "name": "provenance.source_event_hash",
+          "description": "MD5 hash of the source failure event, used for audit and de-duplication.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": { "@id": "reasoning-nest-v2-pilot-jsonl" },
+            "extract": { "jsonPath": "$.provenance.source_event_hash" }
+          }
+        }
+      ]
+    }
+  ]
+}

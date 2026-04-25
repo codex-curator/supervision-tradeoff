@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.tox/
+.coverage
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts (none expected at repo level, but defensive)
+*.log
+*.pid
+*.lock
+*.tmp
+
+# Local environment
+.env
+.env.local
+
+# Adapter weights (large; not in repo)
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+adapter_model/

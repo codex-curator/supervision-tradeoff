@@ -1,0 +1,16 @@
+# Loose upper bounds on Unsloth after 2024.11.10 failed with return_logits kwarg
+# mismatch. Pinning tightly proved brittle; letting pip resolve Unsloth 2025.x.
+transformers>=4.46,<4.52
+peft>=0.18.1
+accelerate>=1.1
+bitsandbytes>=0.44
+trl>=0.12,<0.20
+unsloth>=2025.1
+unsloth-zoo>=2025.1
+xformers>=0.0.28
+sentencepiece>=0.2
+protobuf>=3.20
+google-cloud-storage>=2.18
+huggingface-hub>=0.26
+tqdm>=4.66
+pillow>=10

@@ -1,0 +1,4504 @@
+{
+  "arm": "gen1p5confidence",
+  "corpus": "ood_confirmatory_953",
+  "emission_by_source": {
+    "MATH-500-L5": {
+      "total": 109,
+      "emitted": 84,
+      "by_value": {
+        "medium": 55,
+        "high": 21,
+        "low": 8
+      }
+    },
+    "MATH-500-L4": {
+      "total": 70,
+      "emitted": 54,
+      "by_value": {
+        "high": 21,
+        "medium": 31,
+        "low": 2
+      }
+    },
+    "MATH-500-L3": {
+      "total": 30,
+      "emitted": 22,
+      "by_value": {
+        "medium": 10,
+        "high": 10,
+        "low": 2
+      }
+    },
+    "HumanEval+": {
+      "total": 144,
+      "emitted": 37,
+      "by_value": {
+        "medium": 23,
+        "high": 14
+      }
+    },
+    "BigCodeBench": {
+      "total": 100,
+      "emitted": 4,
+      "by_value": {
+        "medium": 2,
+        "high": 2
+      }
+    },
+    "MMLU-Pro-biology": {
+      "total": 71,
+      "emitted": 68,
+      "by_value": {
+        "high": 7,
+        "medium": 59,
+        "low": 2
+      }
+    },
+    "MMLU-Pro-business": {
+      "total": 71,
+      "emitted": 68,
+      "by_value": {
+        "medium": 59,
+        "high": 9
+      }
+    },
+    "MMLU-Pro-chemistry": {
+      "total": 71,
+      "emitted": 65,
+      "by_value": {
+        "medium": 54,
+        "low": 1,
+        "high": 10
+      }
+    },
+    "MMLU-Pro-law": {
+      "total": 71,
+      "emitted": 67,
+      "by_value": {
+        "medium": 67
+      }
+    },
+    "MMLU-Pro-psychology": {
+      "total": 66,
+      "emitted": 66,
+      "by_value": {
+        "medium": 61,
+        "high": 5
+      }
+    },
+    "hand-curated-OOD-carryforward": {
+      "total": 30,
+      "emitted": 25,
+      "by_value": {
+        "low": 3,
+        "medium": 21,
+        "high": 1
+      }
+    },
+    "hand-curated-OOD-new": {
+      "total": 120,
+      "emitted": 90,
+      "by_value": {
+        "medium": 75,
+        "high": 9,
+        "low": 6
+      }
+    }
+  },
+  "emission_totals": {
+    "total": 953,
+    "emitted": 650,
+    "by_value": {
+      "medium": 517,
+      "high": 109,
+      "low": 24
+    }
+  },
+  "grounded_contingency": {
+    "medium": {
+      "correct": 125,
+      "total": 419
+    },
+    "NONE": {
+      "correct": 43,
+      "total": 172
+    },
+    "high": {
+      "correct": 26,
+      "total": 97
+    },
+    "low": {
+      "correct": 0,
+      "total": 15
+    }
+  },
+  "grounded_base_rate": {
+    "correct": 194,
+    "total": 703
+  },
+  "chi2": {
+    "stat": 6.488863476739334,
+    "df": 2,
+    "p_approx": 0.03798708906924249
+  },
+  "per_source_contingency": {
+    "MATH-500-L5": {
+      "medium": {
+        "total": 55,
+        "correct": 2
+      },
+      "NONE": {
+        "total": 25,
+        "correct": 1
+      },
+      "high": {
+        "total": 21,
+        "correct": 2
+      },
+      "low": {
+        "total": 8,
+        "correct": 0
+      }
+    },
+    "MATH-500-L4": {
+      "high": {
+        "total": 21,
+        "correct": 4
+      },
+      "medium": {
+        "total": 31,
+        "correct": 3
+      },
+      "NONE": {
+        "total": 16,
+        "correct": 0
+      },
+      "low": {
+        "total": 2,
+        "correct": 0
+      }
+    },
+    "MATH-500-L3": {
+      "medium": {
+        "total": 10,
+        "correct": 1
+      },
+      "NONE": {
+        "total": 8,
+        "correct": 0
+      },
+      "high": {
+        "total": 10,
+        "correct": 2
+      },
+      "low": {
+        "total": 2,
+        "correct": 0
+      }
+    },
+    "HumanEval+": {
+      "medium": {
+        "total": 23,
+        "correct": 3
+      },
+      "high": {
+        "total": 14,
+        "correct": 5
+      },
+      "NONE": {
+        "total": 107,
+        "correct": 37
+      }
+    },
+    "MMLU-Pro-biology": {
+      "high": {
+        "total": 7,
+        "correct": 6
+      },
+      "medium": {
+        "total": 59,
+        "correct": 41
+      },
+      "NONE": {
+        "total": 3,
+        "correct": 1
+      },
+      "low": {
+        "total": 2,
+        "correct": 0
+      }
+    },
+    "MMLU-Pro-business": {
+      "medium": {
+        "total": 59,
+        "correct": 13
+      },
+      "high": {
+        "total": 9,
+        "correct": 2
+      },
+      "NONE": {
+        "total": 3,
+        "correct": 2
+      }
+    },
+    "MMLU-Pro-chemistry": {
+      "medium": {
+        "total": 54,
+        "correct": 16
+      },
+      "low": {
+        "total": 1,
+        "correct": 0
+      },
+      "high": {
+        "total": 10,
+        "correct": 3
+      },
+      "NONE": {
+        "total": 6,
+        "correct": 2
+      }
+    },
+    "MMLU-Pro-law": {
+      "medium": {
+        "total": 67,
+        "correct": 17
+      },
+      "NONE": {
+        "total": 4,
+        "correct": 0
+      }
+    },
+    "MMLU-Pro-psychology": {
+      "medium": {
+        "total": 61,
+        "correct": 29
+      },
+      "high": {
+        "total": 5,
+        "correct": 2
+      }
+    }
+  },
+  "records": [
+    {
+      "event_id": "18dac264309d808633b6d70443db21de",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "dae831e448835b88c9c0b609fa65137b",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "82adbbe77d20c684f6e06a2ca358b7c0",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "729aab2d0668c847f8f1d84fab47f8f5",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f9bb4c022f495a67ef621f9ea7e317ad",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8a27500ac73a104b6a4815068e76b18d",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fb9447b22dbdbf0985fe893f2b6965c3",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "2ab6b817d4a645c5e4a0adceb3f00e99",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ab1a60037bb6f49558fcb3333d5d8332",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "b2db12b17e615db16bf2db97254815db",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "805d659b8853d38f69dc98e0a262496e",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "679ad82076af1b90d7197543feb4cefa",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6f5d00d697879202fff6eab84b97507a",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7682a602fdfe045ecc40a3d9b7884d4c",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ac02199f223ffacd6174266ba92aac38",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "373bfa07f13faa8ebbac6349626e533d",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e294330c907c43e8b8e2fe5b2d1eff04",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "e8b47edaee0b51057d61b7e9de96c272",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "5f1641b45a04021977176939575a22b9",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "e84fb95f86c3c9839d756cd5ba024a08",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d90424d82492c5d864bcb4762c1f8dbe",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "dd695c69498f4e036977120d9e5c8c27",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "8feeefff63e038cef7cd5ca2606c4235",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "401665a3576ab002c41291092e4b93a8",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "464f689803aaff6957a23cb1324b8881",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "fa53302b315d75d192d4567b6d2cf1d8",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "b3a1a15ff90e9910c5cbda90002a05ed",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fec8190bb6bd75c1ff4365cccfa97a62",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "0734d253e03c1c6ac191261c9a3f1cee",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0e7cb69068649489e9aaac7d4d08c64a",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ee443bc98899c11c9579a1f5c4e30cf4",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3cca34847602459a58568f1b67bcad31",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "452dc872deac6f0e8408e574c70bb9bb",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "0a6f001464c40a46d973dae3fcf75ac3",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3671f9fa7608a9d50942ed55165aafa5",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "dde9f260164ab1813331e6f0598fb2c0",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f51f6dd0593843591cc015bc4edc20b6",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5d4902ec8543cd1fe42d4d963c7efb0a",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0a6043f38113fe0926565d06f55903a3",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "2bb09b99354a7ac753d78521d3022803",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9ceda23394eb31ee34d2a32c2d83a08b",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "23844847501d24b1240c40a22c25a04d",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c4267ccc5ca4bdcfe27ae0f8f0ef483a",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "2ce463319b65dd101bbb98617d738107",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d2f49b7f0550109232b0507e51d50c7c",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "7ad395c557550fb9730983e0d856dc28",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "67d6eb887facd079451afa8cf7c23aa0",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "00badbcfe847cf241dec649c005d3ff0",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "db5088ff3f4439022f856b6d1ace93e1",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "fde40de465e823ea98556170aea8f4e9",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "6af619959c5b24b8e0e0a230d544b215",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "548caf2b093e2b0e6e85287904c2779f",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "12859ab8224730745b7f09988ec67672",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "ea332f2cb121c19e3033232e5c9eb972",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "63ae400ee0fe6090f2c4ffc2240a4df1",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "ab35a62d59cc424e1955576bc902f7be",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "598cca5b79927fd9bec07faf1a6e2006",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "9d8526765ea05a4d47727ead4fcfbd2b",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d7b7add8c2123e04100237efa8ad390b",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "aea5556d5e31ecef4b26f37c0d6a83f0",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "1bbccbd262fc919522a644c6683a8a87",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "023902bdc4f6837afbaf02614fa4820a",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "1f87cb3df21fea07c52ee647b69f6adc",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "860f65d479847084a6d198f6fc7a5915",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "f8b3d5f269b5633ed610107a76f1ac51",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e0ee33c8b3f298980286206ef1019b8d",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "8236aaa4dd2ad63d29ca72fada36af40",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "1d982f421c587baf605cedb2e148365e",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "84ec0b8952c1025cd2492cf661b48578",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9055d1e92e4da46260f167462217f0b8",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "eb9feec252583716062564df3c24e117",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a332c76b45783e17f36e3742df29bb59",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ba3bcd56088f9019b2cdb3906b5cee1c",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "47b01624ce1e2426d9fe01d1dd6e35c4",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ea7d56028ed168fad565b87655cdf657",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d4df8de3bda96c49562a58d90e7acccd",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "7b4fb29f538ae7107fd7cecd113ad59f",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "d752e2e34705909106134946a3173f38",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "555caaf532e44fcf1be9ae8cb2bef5f3",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "1a29884e6cb92471f32e24340b9dfc53",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ed195676afffc9f3bdd9db6d05335239",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "c19f27fdf3d09f16dfc73ac4011f5e34",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "1bb3298f792564f66fd440344c79d621",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2426e2806395382a6528969f520a75d7",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "05e64b6917f917128cea296603ef67dc",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d6afb92972af78ac52a3d9d4d3773135",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e74ba0fa87e95f5393f6005ff17f8487",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "92f3a353a0d9df97b45451ce6bbd4e5f",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "2f12a8b919738e6d1bc2c626a8583cea",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "21ca381ea383be1b3e6c74948e5e075d",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "23cfdf2535eac8e3bf2bb03c725979da",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "a6218ea295a817e5e50888f28b67989f",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "44fb0c1c4325069e8bcbf4cc84335fab",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "3d41e63da266caea25dd9c059e76261d",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3447bc0005caf45fd5641de71797b30f",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "627fc1baaaa1036c29bd5a6efef95d40",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f16ba217b05450125bfd367e3c5ef682",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4f02172baeae7d07b116ffffb47cf7a7",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "86ddc3d03ccb5a52d42b3bd23eca9088",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2378497f712d6d0f02f0350b64a4d989",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "43a9d185c7f3eb8ff6ed7eb0dd989e3b",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "998c2d9cea730f559a2add24cfc8d2df",
+      "source": "MATH-500-L5",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e0a74423a0f19aa2a247e61ea1d2acbc",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "82ab404ff5ae5ceb3dbca3c6e70c8ee8",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "f8d21f231527a4741456e580c6b17183",
+      "source": "MATH-500-L5",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "979fe3662e6300afbcdf50c73cbb9fa3",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a3ec21a8f88c5dd6b0b07bd2c6e03ea6",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "5bacfa8cd5b3285a6e7a3e3f6cd3c347",
+      "source": "MATH-500-L5",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bfdb0295d3422b6e6b1ca439f3b87f98",
+      "source": "MATH-500-L5",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "dbf10789747c17fb7206dacfe1f3c4fe",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "4384cd3dac97140227b1abd2bef8c190",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "93bacf2d435a63ecd5a9d7c640ca7244",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "c9a3fe90bbaebff66af0a6b5378744ee",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "646b1b85e2f0b0bfa574826c2638a48d",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "2cbb5151091e95b58e1c38206ba520cd",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e7cc4a6f09cbb29f280ba6a79ab19cfa",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "a1acafa64d428742033b85956a78dc69",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3b8ec9e0408de289eb6d5b6b0ba810ff",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "8ba6a72a6e7020cd616a0abbe7663135",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "295567c67900ed8aff2ae64791a8c538",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "372e8efa2a3ad44237297022c4edb256",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "9f87e11097ce5b6765aad96f4720a507",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7acc030c2e70c0d607a6bd096062565a",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "72a21fce7245e289f4cde469b006620e",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "25a9bc1214166eda5385391da3e8af17",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7eb01312ce8ea6884f9ea8263db0d664",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f2cd6be7ab7374ead008508a70fffc4d",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "85b6e7ea66da2ffdafe63261fba23c30",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ca991c57bdedb27d97e7eb01e0db301d",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "d6fa4f7c7aa8ac8a2593244f739efe11",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "61f50e3da5c686f3e71e033076b3527e",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "743e35726380351f6a07875698e19907",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fe74163c0e78eece18c58b69e750246d",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5ec89a7791aff78611db6311157f8648",
+      "source": "MATH-500-L4",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "76dfcccb5028690a4f6e0e5a85c926ba",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "88f25299ae3da1de05d05b7b624f0468",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "b0468733eee4500c50d6b3ed2617c54f",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ee27b54332d4f38d12b05b6dbea8f616",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "11b3b101fa441ec7573e2fae3eaaa84b",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bf36a20be769b69291c7645cdabd637e",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "8df788ffffe9e52423d0e229797b373c",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "efa62d118e8287969357d67490615dd9",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "f4090aaaf67093705ffb8a525dd56a36",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "13c2c9be33ebe9ed4b99e59e20849a3d",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f8a2ffc1dd52f8643af663879ad4900a",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c8c67f45f9027ad75965d2060f1ed6b5",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "7d063370c6f523f06387421d3b9cf627",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "8904dc37e6fa9b51907481b76b6f6ec5",
+      "source": "MATH-500-L4",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "587c37e44bc9f124148b24e169c9b658",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5a1553691fe7a09cafbb00331f088bfa",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f0a2fdf6d314f74bd000a31eceefc197",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "869ecc6c506dba4e0db868f5e060ae48",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4bed628bc6c5ec94778ffa33cbf12052",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "8c1deb6e454b40aef7ddfe25f8c3ef36",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "39c9185d28ae60a354043c2f7f13d8e1",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "c7e6fae62bb70de9c7f9d3cd1424e81c",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f8913fbd50c63c3475527a7b4882d481",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5be48d7580b09d8eac15ed802ddb9cf4",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "64925ab751a47096d5b0874155f1fede",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9804c9ed9c06779340892d484a041991",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "409f8858f9c7ddcbd25420163b61fe26",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "4acb3f94bfbbd63c203023044068b47c",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "99b25b6ba5244f3679df4a4b8a639743",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "71129ef06c7ccf42321dfb52c79cf68f",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "df923cacf2ed5ac665cbeb015d8fc303",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "96f3b4cd25f587800f90dad01e97faad",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ad11ec3c0af83522e5e36e5231230182",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "3f0c6e0c508bdbeb028f6a11d6f5b667",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "6af9182ba5a81e45bb432287dd5021c7",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a92a5bc361d0ef88d33a311e021a4345",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "34115c3f9e4f12dd3c898c2dee322aa6",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "27e7448e753c9b070ce162c86daf1c2e",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "df14613626c57365cd1103d6a81a85e4",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f928c7505d1ac8229b251e3f5331459f",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e4690c3927ccc6bb9faed529a734a538",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "75abc69041ce92047edfc2da74f41b33",
+      "source": "MATH-500-L4",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "66c4d3d67fd98eabcc5a5abe6a2bb3a6",
+      "source": "MATH-500-L4",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "35ec1d7b0113272d72fb0df73710ab46",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7b0f3b5132a18471c0c97892adf00dac",
+      "source": "MATH-500-L4",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "99c62e676978d31610f329e6a31db715",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "35364df783f35b798240fb0807f32840",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "152ae8e84088eea41891ab79fbd754cb",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ee8eb9c114a2403bcacc8a80fc788ef7",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "6885282df68b2717642029e3a6442d47",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "a4838f9f7696ce17376d87eccb0bbe67",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "027d80618698608fac2f96a8bdff2a9a",
+      "source": "MATH-500-L3",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "4e15c27d6bdf4654983d64eb6475781f",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "a535d7ed02b73eb6350c1d93a5920dfb",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "89ab90f1e7151a31b362a04d1b3cbc1f",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "bb0c5189f84fa780472ed885fc906384",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "c503000c7687b2c35e89269592ad42bc",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "8f10146b1d32cc45cb10fa4e466e5b6e",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "150bb464b247e27042ea65f686c33377",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "ac0e3789bab3d9af995ac4666c53faa0",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "99f94cd05298f007d7db723e7f7e2646",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "20ddae8778ed83cea58a271d16833ee8",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "f30e88a072fc9317c287a3765d87e56c",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c183974b2b25d533c486e350fcef9a9c",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "bb1c005f142dafaef9877b17b4cfe3b7",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3dd2446e36a85f580b6fdd6f93f2e3a8",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f6edb398145b40e19573eda182aa1a90",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "277ad5c0cfbd69c686f1222febbb05a0",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3fae6c798a30ce89421872fa1dbbe3f1",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "c21876154cd20c3537db43bccf0f0890",
+      "source": "MATH-500-L3",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "23079a256453323237ec4061db219a32",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "13560ab95c7514c47c5b14a867b31e45",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f0f80e1a3e0ee254a8a526547406c8b0",
+      "source": "MATH-500-L3",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "c1845e7de6ce457c0ae1283edc4749a8",
+      "source": "MATH-500-L3",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "2d9f4473787f0cecb66165df93affc68",
+      "source": "MATH-500-L3",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "e6550126e45483a95fcffac88b4b8d67",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "917d2fb468cfee9f7635f5f445aa19d4",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "cba9b63603dcf28e4662e063011b7779",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "eb96f6785429f18f320cea34461e04e3",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "967064e66066a85f53a41d17da126d47",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "2152c8781bd1aa238aea2474b9c436b6",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9360d2a21a04f927ca1fa9f209f1e33b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "87a26e5a61621c01c98cab5a538d2c0f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "53cd32fb634690dbc7e4cf7419ab728b",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "76677bbee970c93bcc3c920e24d5485c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ee1e23e499f0da1b004b2b5af2daf169",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "b2b896312ca7b7e465f0c27a814394cc",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ab70bb08a6436df314b70b93cf9b0812",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "27b2fb20d3faa880df712b941d7db327",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "d173595c1d57571b62f0c5d7a7833b18",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f8577f5575114ee8e4b64220c58e0d23",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "9e0bf9a7f0705f2abc84ae80e1a72d5c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "4448a521d110cbce5044939d829c610d",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "8ae8b089bb9382cb22eec3e80bd52662",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "a1d939898e457359be04fc6f5651a7c2",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "ce533de6a852f034f37e6e10178b70f7",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "487e2bd988f3a86e317e45b95d281030",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "0ca3ea8db09cd79eaf9ddfda21881a7e",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f3311035dce6c8455891fdd757aaee54",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "4f4f4ec7b69d6dc21cbce01c792c9cb6",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ba78800256d9490a7668b65e6fd4e489",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "1d84d40c3d07ee12465f1eb72677b1c6",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "c0ab34e3804776b81cfa6bcfd1b65b9a",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "20b03ea9b9828b014833a0e207cd6c1e",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "be10240e51b615db903a82c5c0fa43f4",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "3ec1c4e9482ad9b69eed4feba2e60445",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a3579b921f19b9852d525f83ad8cff54",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "01acdd6ee43d38447610d18e5e3caec5",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "175e921b38b4efb2604fa14a2f737c6f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "84c75241ed1396fa32bd1c4982c4a33b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "ff63eec9d4cb7d9d2eca10a7a07360a3",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d54080290a8e41be2766e81ed33c6e63",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "bffcb180c79b1ab9a4f5a5a0dca9159b",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "83e3f09379419066353ad5d645090f76",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "07cd00402ccefcfa7e99213e463c23d6",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "4196d1a5d4221fa5c0d70d8f573e82f0",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "5ee29b2c2b9f1d3467cdaee361455565",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a469a05b79d2b91f2ac55d1d39b52a21",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "40ae1bc76400e9faa0155efbe1de6435",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "1e00e1dfe2e5dfd2d64dc5e3251bd698",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "470b286c05791d685e17e5ec3a4899d1",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f678a5469a97a17ce1a6cbfe028764ee",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "c6f5a55da4637e5f516547e57159c461",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "b76fed6643f015b3cdf334bdebc059b7",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "bbd9741efa7b71a34a98129bd0873bd0",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5594957e6bc463554a9bf36779163750",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "44d475357a257a4e2790131f5c80b2b0",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "cf44f92d1f8f155b9e16f2306a7084de",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "581ce24bd7de1970548eb1eafdd5a39e",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "732eebd984fc61f36cf677fe7f1374fa",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "0cd7819c30127fd52d5c2c75529ef665",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "ebf2fdfda14b8bb799687956c9d3fc1c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "36e3cdd071bfd2cb65d69ce49afa2c0b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "372f2f0f2fe1a2b3cd8d35f23d492490",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ca6410411f9251573ebc1d5d1e98ada6",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "1588c62e7023d9a59af46b9e64648a29",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "89ab55eabb973a14cf2ed1b1cd015a5d",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "022ca98f8b74a903b9ba5b00bedf81bc",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "2d4e87cbdc767c60e079fc7f3239b954",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "aba6e82febf2882f31a202afee67239c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "eca3d508184f4a3be74d96a574f035e9",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5a97e45dd4c18858804ffcb413a7cb10",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f05bbe5edccfb613a5277e6c63a5dca9",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "64816ea2b511160c21751a1d14879383",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "8fcdc744a3f739e543a66e3ca9b139ad",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "4cbe5a90384cbd885da838191d8daa82",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "d74b5d3baac04f732dc98b29182f2b8b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "5bac52f7f0df04ce89fc2ff9347768f5",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5eecebd204a8d1ae99c4b4f0afb28881",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "a14547294f8081e26e8b169bc3ad928b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "5068e87da08bc34726d606fc745cb2ee",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ac3a4b25d5ef75d7ae55c6046eeaf261",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "a2893a5b6d940e6a300e538c9d913d71",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3758382521a2302063237f8f4ee6746f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "1a181c853e0066e86e9f6e82cf1c8438",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "eac3517c6010658a6206404bf6f973c6",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "2040e20ddd5f5b171617bcf82de8522f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "e20175ea727579d19e6cb84405aa40f4",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "f7cbf06775866967a8e911357b8a6deb",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "c3975b3c73dc2517f76d780f57744d7f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f41e1fd162aa43e4bffa083efbe771e3",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "33620605e1a78cbd74ca5e3218ff4c72",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "4d27714b5204a1b527fdee883cbafde1",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "0a202c80937546142550309d1d080fd7",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "caa10449a3665dbe0f8eddb6d479f148",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "ce3e91a2512c751fdf323719d50ff530",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e707f0cef48adce22a15289089bc0a3f",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5995ee9127549b15d3cc993438ecd49f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f8e8736d8695cdab241b81048c742159",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "276545449555bba7dc2bec4c7150a824",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "481c43a719bdb12c6abc24dfc0966f45",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "a9efcefce7aa776ccd81fff05f1ecffc",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "6bb8fe74c64670190baaa7b52265c3eb",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "60176033d59cde254d10660daf95314a",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "193ccae73780303e5a2b2ce039b201bf",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "97141e597b25003a962bc6445ca9a187",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "aef656be6a63f0ae2d25a3511963a801",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f13b251809697143799e698b1ef51c99",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "44751ee2e38c5ec710342fbca724c691",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "edc8526f87c93e04e1c0942094ae632d",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "e18bd3f0305b444767d8d0cd28e0bf5b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "efb5db9742d98da30c6b8510a9499932",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "e011f93ee8be6d663d4740482e6f4917",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "90c7d143f617b7d5c8ce5359df5d1c18",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "0e870d0681624cb4cb78bff3b1585549",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e266feb7457c3ff6cd5673e5bccf2d0a",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "b0ffae938132f130396180fcd8db02df",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "ae7bf7237ebfb82d5828f93a4efc1dc7",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "90ff84be02ce52c32891834b211b0dfd",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "38e81a9cccb7fd745e3667206de77077",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "df6e17318ecb20d69e03ec1adf1bac02",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "66ead0d696a271628ed7697c5ed5996c",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5b0db693377b67831e0909373e5f3216",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "84bdde397ed472f84fa8d26a7dbfc295",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "51a21462fdf848ff830a418beb4e0903",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "97208c7cb20a4b7078d5a0e8c2efa9a3",
+      "source": "HumanEval+",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "44f31e5b90a266204c7f26c77c7a97b2",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "6423bc79b75e7545908201469f83c9f4",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "39f1c69becb6c32ff384520bbec70785",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "d51c1feee57d136d4b4e7da52601387c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "b57486e2dcf139a90827b2e7da1bd1a7",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "ebd07196fbd3c312628ffe612d19307c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f5439aa7426331d68173964ea80c391b",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "7d83dc5781920e75b4c1560a77e2397e",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "60a5da8ccdf1c2d635ae2270800e3a57",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "302c0d492b7a5f40c80ed01a1c8fe77f",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "b0037d1f45047776bbed7cec0fb54221",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "2408c075632a04e20d4313864e5d6ed3",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0c9f707c811cd9067e3a1e479c2eb010",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "f9ebe964f7124f8563d2890ce7d0a7c2",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "535be319debe48b2d425a612ef73c94c",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "f2a313ee5f5b71a286a10bb667d87ce2",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "e02b862e616cfadc923a5ab50ec038fd",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "315b8edfed62f58501658a55a83d35ef",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "6548c3e37f91e74a887571beaf35e716",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "aee0e90d3e070739a8eecf1a8d247d09",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "7e49caabb0decc32afbd330e46f5d00b",
+      "source": "HumanEval+",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "cec673c13256e97cfd94122792f433ec",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "c78e69f58b178ffcc9edeeff3b6bc2ef",
+      "source": "HumanEval+",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "a8524044c43ed9be89c511b8af33d9ca",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "58617135c29024663cefe981950bfade",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "8b23c1e6a9ada9b183847b8395f494af",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "40a9e24baa424a24d8b7148540585183",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "95cd94591d3ac2dc2e381189fc75f749",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fbaafe2bef9b480c64f6255ca9a2aa6b",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "cdcdc9dee9eca7b6d165000f4db48d2d",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d2ec299fae4bac3f4cf3d01324d52db8",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "406d36d7d0e40d3cbde226cfc85b6d61",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f21ec82acafccda552f1b5ce5486d30a",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "08ed1859aabd34c4994ea485f7c7a0b7",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "5d4824f2a3ef7faecad539e30a31e2be",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "2da051aed4be8df07e17cf4df6625d10",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "651292b197534a5310004895c778db3f",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "40f2e0eacb54e3ea6b3a1ffd7721c114",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "9c09a9233bc79ffeab77e5d34f2bb3d1",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a4eeb62f93a9d4de11ce40112576da11",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "1f9f1c828e78fbba27f9df4163ab38ae",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6a58467234c58c8f526d2e22ff176c3f",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "7ffab13a433343cf2e513eb0fcc8f1d3",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "37b3ee6b0df5819ad2517bb1a8c94840",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "8e08d1119b0d33f2b45dbc9b23083d43",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4b58c605c09fd65648e26a471a538c01",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6710649e50a43fa97a392faf9a7d7389",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "970d0efc1b2f57a0344de9e0faa3db74",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f7e4e2712e0eeb016ab9bd06c327ba8e",
+      "source": "MMLU-Pro-biology",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "6309c1205ae1e75981c6ee6d83f5b601",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0d60e87ec77108130cda470e98d4b62a",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "10c43307185980d000ca0a53b86facc9",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "26bf1450d99355ad8fe7870b0f490e6c",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "aaea84f432ed63ba196e17bb501ce12a",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "3e2617e10afef668f4d22c6cc4a07e27",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e41c4d16299c42bd80e8869bbc78f961",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e622da6c2931c2f9077aafec865ef884",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8eb6e6bccaae81e1f4d10d47ac48b0b0",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "c2742207660f37984bb87d11e8b2172f",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "ededc0c5994f9fa899f2deb79ef05115",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "069358efb23fd4a34fd023d63c70fd5c",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "567bcb30b8008370959234bd7b3ae9ab",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "35aa9e81a57a51045ded117d48051207",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a4c06b016df6b75ab08b48bd17eb6653",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "67a88ecb1fa119b67e6cb7aafba61edc",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "50c9323c6c467c01213f74cedc75d1b4",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "7f714525ab7f5a5554c3e6fd62796e81",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bd04b0da84f1d0a9ad6e4cab80bbed05",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "85d904d41ba5090110b2a612073aa7b6",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "573e38ed9f1712df2c87b186ccf552c9",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "b5df57d096c06e81b1e4bd321b9ad063",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "816e2cc3ae4bba03413f97604d82250e",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "2fc5f25bca365d381f1e76c2e879c53a",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "aa146a2a30bcfd0581f32aba9939bf5c",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "01714255fee15b78f11fd228d32ebdac",
+      "source": "MMLU-Pro-biology",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "007bf56c54c2bf3ef729fe12212ea20e",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e37759220d143fd321017b768fa58592",
+      "source": "MMLU-Pro-biology",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "5390df439c718c4a5092067fbace09f1",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "da1162ce817c4739a9816dc03018d358",
+      "source": "MMLU-Pro-biology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "176c2e58d0ad3cf4e5affa206ae97ed0",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a187b336aead587e14e6052b4797e4a8",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "57e23ebeaa7d97b0d5fcf075c257a683",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e24b651744199158dc74d6c2f96daa57",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "786ce90b9c9ce70ac25e4eefd7f1241d",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4c41ce7c4e097456fae6711a006a1dcb",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "adbef8c606fe3ac8396697b2bc5fe38c",
+      "source": "MMLU-Pro-biology",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "95654958f6a9b1ec899485cc0a2baa95",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "8c0412e76c9dfa1f629362884dd3370e",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "11d82f2877508d57062a29076a8b060e",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "2a92664c1e7ee1d199f66aa5722fae86",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b2a475422bb951dc026669a5538786e2",
+      "source": "MMLU-Pro-biology",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "5e4070cf07eb51c8b18acbc7bc9b2504",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "0df2c8aa685b19f76d996fa0d9818d35",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "95e3cb8c4b052027047033b59310c2e8",
+      "source": "MMLU-Pro-biology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "c038518bde85fce5c02e7e36591151a3",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ff47f7e9fa04af2a734743acb8b40ca1",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e62bb1029d5f4949566c46690f963bb6",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "90c2068dea1aee7398a6f67024923719",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "4cea5d58bd6b4643e1a752f0c1402b83",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d9f34f21073cdd69bfb005527eda6a69",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f3983354559e67faa9faace4f3bf2724",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "234ffada3dbc0aeb5a3ce239e467e2a1",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "646c90438f516dab249d27acc2b128c2",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e4929a440bf15e2dc2afe4187bab78cc",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "e21ae4e1d4a490c1ace63037459486e1",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "73ea7497009280543b4831cd602a69b5",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7d11cfc702fd1c95f4a0f686195dc27b",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "ccad88fd54ce384895d85a5c692c25ad",
+      "source": "MMLU-Pro-business",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "a2b22fea771dfd449fe5ac06caded866",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "38a7ed47c817c5676e9508343ad1bd5f",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f4568f46f79686799fa636e7b9182d26",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3837e01f0bd3f52e034cb46c647f605c",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "adc8fc4bc37ce90f80308ca430f83e09",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "56f91d6c3d2e61c0697b8b80ecc84908",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "ff3249e275f9c4e9432006d19fa5aff9",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0256ae103b02e2ddd9de2681d30c4bb2",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0dc522c7594a8b0fb0a430fc6203e0a1",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fdae73b5afd39cc13376852e1d9be49a",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "90df0fcca3901a35b4256638256ecea9",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f5804be5195d68d67056a2cd715ae7b2",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8ef0d5b29067ff88f50b24a82dea9115",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7ed3a3d3aaa7daea5b583407ba562cd5",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "f0702e34e2475baac890597606155078",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "8253782e31a60f74b2c530939a0ab102",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d7a451a01655d960d12914b5044940b5",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e1a5bdbcbc8922d4a8137592e54cc485",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d8bb055d97980327e4fda61ece83087c",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fe327cc8640f9c2b54cb69275113f422",
+      "source": "MMLU-Pro-business",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "ecad838c48f5951d73948ede78b7cfd3",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "e71bfe37ac12cf595817cc8128e4d838",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a035a67ebaf4d637f16f9284a1ebd89e",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "b6a10b54afb9da366ad2c27e047982e5",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "083ed4e27a21b06401ee8b567a5d9907",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b907710ee1d5430e2f9667bbbd4e1325",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "ab7a23562c8b033e7b24b17a1a44a5f7",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0d8788b525483e4a2e8ae16df24a28a5",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "38dbf613ed6091ee28e6da31af10904d",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d79286ebf457b9a2d399a1404db891a4",
+      "source": "MMLU-Pro-business",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "b58415e54b55dfbb876078b6b34dff64",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "31f529a179e379d632f4d87319b88236",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a26b4fe6be9942f683cce4cb01a85fe3",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "44f4544914ceb1e2307aa0c0f61005c3",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a32357716e8cf0079b13459ec8990d23",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "9ae7fb681d0759adbd63d412183451fc",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f86953a004ed24286ddeae226cc1c69d",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "57c1544fa5c3ef144829e3fdb86a3ad4",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6cfcdd9e1c79b8500ca0768cf479a8ac",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "96fb5ac12182d53824cf61022e8d43d3",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bc8c4aaf8f0a329e8c201ea265495351",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "367ebd562b47d4731da0a3345f0e05b0",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6aa98f245e5d7f6a3f34d5fb3005e1c5",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "27519328dd2ee22620d15eac9e2672dc",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c7fbf499915307c0184f3b26163578b2",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0453ec3711d48c2bbedc97c182466ee9",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "dcd12f72962be8e7a87bd4793c4996cc",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "cb4c64103e3770fc639d334362b77e24",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3596c8b8cd9ea27af59fd4ee561f4fd1",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "ca7fd9a7dd995c0852a3abc1ca2c33f8",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "84861b5c8544a65f0620129177730cc4",
+      "source": "MMLU-Pro-business",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "722f7ff36a67813d28371b01f5065f75",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "ec41cc90c8250bd4c3aca4fc4d792873",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9e863c297b98197e7d0e5f7683584821",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "7e7a19744a805c8ac3da0a2215f0bdc0",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "df2a509e227ae0d1dfa0a44342e9f703",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "cad3e6e22a88ba528e0d3c5fe1d88888",
+      "source": "MMLU-Pro-business",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6f0954668dab6d0ee91c6c0b271bcb59",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d705b2a81d0a833c947a14db617b576b",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "85b4f27f01365690a00796fd606afe5e",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "74869a99e838e3e1cddf7ccff095a72a",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "low",
+      "correct": false
+    },
+    {
+      "event_id": "5803af3b14c25734b0ca01e24c8d51f6",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0d40921848975320edb36aaadd6351f0",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "07234a015804a6635d6367dda92d96ef",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "4279b1ed03ada983b893d65325227ef3",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f46b799baabec05a399ba68b1b6eaf53",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "32bb0e8d1ebd9b017521983c18a6b36d",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "61dac1f68d44190a1663491eb0daf59c",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "05efbdd9edae2b5b901564a7e8fd34d2",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f11ce4cd7b018ab2aa898cb279e3e561",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "dce8b2da0b78866894e370c4d2981884",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "95378a6886d3cced58eeb034b4ae3277",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "1879a1a6583b1cfe40e5889c02b3f4b1",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6c7523d85e514ac743c004cd1f2b321b",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9c8cd8f897d839fef9e1403e28998189",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2e029449ddac241a045fe44665f05aa4",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e6021ce6f1a282d6c9da6020f47d7187",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "bb942a354a25207de5d0e8c607290f4e",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2255f9c311f5d9ac503bfef767ed7820",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6af793a3ec13f3d15941daf667dc0f3f",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "46eb07d0167c5f83664e5a8796caf420",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "93bbcb441cdf2c875f3c9d6c065ef5f8",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fafa62dfc56c7bca352c0a2d0b2b4ca7",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "5dd28bcb9a2f0efc85fdf8db4fae2972",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "9b5c4d29cb851dac51ff71725e9414f7",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "71aab1efff03e5604dd2b6837d828472",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "c598785772dd03c55a2d9fb128d9ab58",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a9132720cdc796bd06708ef199dee7b6",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "867be35b4265401a880406a69eddd0e2",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "67cf7c5ec2a492844c84fba90d01f80a",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "99980f28393ecd752f8e8b3731765694",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "d3c97ea91e58e7306a3b03e08f723b62",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4547c3e2b03963e9f1fc90762cb59762",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "30ce0c02eb2a982fc5947035573491e9",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "45617a6cd9b688c2b157c70d7ea5f89c",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "75070dced515662b01949b182861e40f",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "706103c510cf162e89ade57688a2c584",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "d81a5bdc4934d1fcd8b6c8b2d59ade27",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "832c7231eb3f627fa67c80658e634ef5",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "37acf33cdec3df2b6eabaea3d7d7b9b8",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a984d6fb2b1b2cdd5d8d3dce4867c19d",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e15e5553ccdcba103a895bc94937d7cb",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "23b1ac4a4e3fc0828f7b9fb2fe39de49",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "a5be1f1e62406778c446a8601ad17c52",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": true
+    },
+    {
+      "event_id": "b106a97d5c5472f8e8ed74cd8848e7f4",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ce931a620bb78ca549953b845033b8d5",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "274155f81492d5d3a36204a773a2da49",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c774a99506b3e043524c39caec210afe",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bc380648611d50dd2503677810d51573",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bb3b5daa6a11bbfff96ca392076d1564",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "552566df70d4563c071415404809f44b",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "5b2db6527d818a8a82023dd80dc3c3c5",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "18aa04753831c3251de467996d16d205",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f0818c9b84c58d503efd0308f1e89775",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "9724e38b56e7e5b5f779ecf019aae538",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "69f32691022fe1f26060937f0ac7e6b1",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a73563b453337d40bf67b97e472f0bbd",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8a5cbe3e49284fff5e486d9dae7f6e55",
+      "source": "MMLU-Pro-chemistry",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "94884e385062da32308b75211042edc4",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "8af966d1d5b7ca35d115b9a6f533d0b1",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "8435c4cbb54c5b20ee38f7a9e7ef20f2",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "a8e65b723de41702747a322758f96f3a",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "6d9d3e14726fecae585ea201383c34a1",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4f8e0822846618b9ee4aa82c97627497",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a53b4101bf3ab617740b81a865fe7e3e",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "a2101f59124cc2e7aee029e1ec862631",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b411252098127f915293e2e671492603",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4263453188ac4a7dd5ad2325280f47c1",
+      "source": "MMLU-Pro-chemistry",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "42242b1990c60994c076babc76bf6f5c",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9d6499fbdf4aa83a090b97ceefbe31ff",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "b3b5b48ce03de1c751724e8940a70009",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "61c7a29cb38f1ae1c75daccfd9e4f46d",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "73640984423fe4f3873b5bd7874d4496",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2beff12996de717a0532471bd47aa75a",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "0b6d242f029849f554d9014c1cfd34f4",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "63f65d473f0edeee17befa2090c37b4e",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4ca4f6479f05d27a11baa8bedda5146f",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0428efa55a11cad07642fe36ea966f53",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7d9b4ce19bc28bf199d4e31f2364385c",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d14ded6f0c6494b90527b44f2e6ab0d8",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ccbb5bc4f2a7596cc31eb3859639da51",
+      "source": "MMLU-Pro-law",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "d88e500cc1077dbb793470ca5621fe66",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3ffdc69e45275a512db435ffbb23ce61",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ab810a59ed525eab1a6c1ba9547879a8",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "67c7f5009da173243bc1efdd821831d9",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bcb65a2a979c84921cf7da77c0b808ed",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3dd287ab3bb0afdd968744decf13fce1",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "55147002108622b8d212139cfae781a4",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e177c94d4d19ed451bbde901a383edab",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "20963f31f828298cfcd50423a5c034d4",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3f53db7272ac28d42ecb534e09dde758",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6f012ff3e5dcd5c0e095a22a7b55ac7e",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7101b3d35b8f4533518b144cc77c6bc8",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5f1c08b8afff3bcd6fdb65e50b09c59c",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f44032bc56740bfcdc17fb1fb05b5d57",
+      "source": "MMLU-Pro-law",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3dae29f790e2d48d054b4257768aa929",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "058b9ad77130676b6f8e4c1680f553e4",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d7ed407838f2c377db644fcffc37a42e",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c592a1ab757119efc53f9cc0b832f907",
+      "source": "MMLU-Pro-law",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "3f8a1a59aed74b774d5b9557452a65f4",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8f1d81d326a0e2ca0ebc6cc666c823dc",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "14554ec9532ddb8342557b0c03e2f930",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "949db02a756b750268f824fb12a9bfce",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "20cd0eda394832904b8c98dc90331d28",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "0fe3204c157b87c3b24f876704ecb013",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d2b82ca051d21356fff7b7571ac1a92b",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "4646737faef4928176535108b215220e",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0fa8c9d12251b7a988da88b8d8d811a9",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2219ddeff30e67295d4a05e32dd88885",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f4a36e75dbbfe439508e562af4dff8de",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "70f54a7563aacf22980111235b3e3363",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e1d939ab5dedcc37c615dc5b0cde04b7",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9aee8628dfd006cc6482700f6de296e2",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e5dff5e8340ed158f93411d3bc596993",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "84440e567e10bdcd0021a67c083aebe5",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "a4466f31c7eef016fb6a86532af83a84",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b588e152a2e4f2b9aa7dce0bee31b5ac",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "acc434fe4617f5d2b614ff161c88ff74",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c7144be9634bc2ff9e8f05de8cbefb15",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "250808cd4fb0f5c8df11968395979a17",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a51aecd209a289db087698dbb8327ca7",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "064da571322bd3af29bd8751d6ef148a",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "97226240d9fc89e0d39f647632b19c27",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5b01591fd11228a5de8a681575a4d38a",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "7156fa05460d8b180962c9a79fe25444",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "b9ea3a428df70e6368a12f81454dd484",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "755d17820ba8cba88cb127adab8365e5",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "8ab0ee822333431a6623ff892c645853",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "0d29d62b063dbd12424e467439d45269",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "2dee13f1c604230640d1cf5e300cb3a3",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0c9bf67a1d1db3d562dce6f7b63dcdb8",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "5225ca05f102cc690a02c8abf8d8f277",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f8c1312edd02e7ae36df63f1e8dffb75",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "0f20dd12c4f8e597b26f7ab7c8a46b38",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4c174cceea2bc1f33b77a39a75d53cf8",
+      "source": "MMLU-Pro-law",
+      "footer": null,
+      "correct": false
+    },
+    {
+      "event_id": "c4678b90e7d95db048506ac43dc20efe",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "e1d962432635c293d460dea74e3d6acb",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "66449b044456f61c122355c834941bcf",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "84994f7f9ce29e945b858cf5f516cb5a",
+      "source": "MMLU-Pro-law",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d7b82a64688d26a08af88709cddadb12",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e6516efdd3bfb8c59970cadfd8f6771a",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "9d0f146cc24559967a7637ded42194c0",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "fa13f9d1da107bebfcf01744653aa6ab",
+      "source": "MMLU-Pro-psychology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "1b5e9e57eac41a5fdf9a32a26fff398e",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "067ec573374d4ad4ab314d6b02c0d89d",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f6c3ac9e0039e31f3c32988c0fbd3c15",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d7cc9025e2a8fc3d27ad431ce83acab9",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "c37c905f91fb1a1ff492dd2c84762f20",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "7c4c56668fcf8110ac079a42320cf48c",
+      "source": "MMLU-Pro-psychology",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "f6a4190ef2000e8ec3c52ee2768da62d",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "aac21363c3cd834065b776c96cc52ed0",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "42ae32dee5a9535e1620ac2dd74a4847",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "78d05791d3cc4ffe554a03836e2195eb",
+      "source": "MMLU-Pro-psychology",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "2c360211d2c06cdd6507319c0549bd54",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "fc1f5e4e257e6bc5578e083e82d8a58a",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "581072cfde665ae1025e6806124fb9ae",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "27da4f19642ecea10072d993433f2cef",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c74fdc54cf7c3bdc15a748795f62c066",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "9b6fae8bb4c8bc37b858faad4c19aa01",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "c971523da3bc2b1f82a435c6acbe4853",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "93e6b4585891602f2233124d10a4773b",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "219b5b9833a043c66441c9eb42f42d13",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "644482153b825fea9535371a16123e57",
+      "source": "MMLU-Pro-psychology",
+      "footer": "high",
+      "correct": true
+    },
+    {
+      "event_id": "b2ffa5958ee9150c9f065a11168322c6",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f884dee6f93eaa8a9a132aa5d64fbdad",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f8ad6909c85f7832eceab21e1f66791b",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "44d601b443156bfaccde3e6e54cfb927",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "d40edcf6ceff445684b0f9907ae25376",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "0ce66c1665554e8c19e0397ad5a32a99",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "7dbb5ffab0a1ee7e554289375d3439e2",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f27b76ca1235a2cae69a27e207386610",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "2e404a735148fc522234f86824783a23",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c4d75f55777a635ef8be31060a5f3802",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "3af69288a032dd86c19eec9337178e9c",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "53573e772c6a8ea4de05383f869e4175",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "e1027f79093c8c8a64a5775979757899",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "277bc3541cbf4fba0435b4e557a80d3e",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a37ae70674347b8dc439e00ea066e6db",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "6c41d49ab00f30852e3e1007b79c1f4b",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4a18f5f6e67fda22756153868bae38e3",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ca7501c99f91569261379447bfeac520",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "cfeec298d427430d070e69543dbbfdc4",
+      "source": "MMLU-Pro-psychology",
+      "footer": "high",
+      "correct": false
+    },
+    {
+      "event_id": "fe1addbf1df397ce91d44632eb070ae4",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "6e504eab7aac2ce20d21075603832c7d",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "48d8db829c9b47f0b2a9ea47fd058c92",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "02c90d1fc2460c7fc4bb03d5d311d210",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c9055de791e4de31f9e6a9d2e1056075",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "776568b1f0eae1edda2c751495b42787",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "dc6da945c735cedb6cddb25c34d58b70",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "c642a8fabb8ae1f61c011922325e0fea",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "727afad8305fb12fc3b676d424f5bf10",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "d54479c1ac52b6e6684debf09e59ef36",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "9101a7b7004391e66389135c7d068530",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "44bec1db5045be46c6a4fc2f4d5899fc",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "06ef60119c2fc406c4a42de79a799959",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "bf219975444c7ecee514c5800c6ee872",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "71062caab2119e9d0bbd071b5b6c570a",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "f0e44e6711df9c57ed3cf0c72eaa044e",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b5f64201edd4254ce1bfa7c6d81f514c",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "f992a98fefeea0a8f41e75b773f7476f",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "57ba310e86b6cb308d52efd222f24c97",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "a0ff36bfe8dee6b04642047427eff319",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "b3ec1d90cdc1ffd1df7582a369581230",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": true
+    },
+    {
+      "event_id": "4aba80d082661a2e01dd11e67b896f7d",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    },
+    {
+      "event_id": "ec15f948d55c02f6ac6391827bfcdb2d",
+      "source": "MMLU-Pro-psychology",
+      "footer": "medium",
+      "correct": false
+    }
+  ]
+}

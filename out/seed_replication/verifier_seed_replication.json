@@ -1,0 +1,110 @@
+{
+  "gen1_continue_s1337": {
+    "MATH": {
+      "total": 209,
+      "correct": 13
+    },
+    "ALL": {
+      "total": 679,
+      "correct": 142
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 26
+    },
+    "MMLU-Pro": {
+      "total": 326,
+      "correct": 103
+    }
+  },
+  "gen1_continue_s2026": {
+    "MATH": {
+      "total": 209,
+      "correct": 9
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 164
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 28
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 127
+    }
+  },
+  "gen1_continue_s42": {
+    "MATH": {
+      "total": 209,
+      "correct": 7
+    },
+    "ALL": {
+      "total": 703,
+      "correct": 157
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 26
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 124
+    }
+  },
+  "gen1p5_continue_orpo_s1337": {
+    "MATH": {
+      "total": 130,
+      "correct": 7
+    },
+    "ALL": {
+      "total": 544,
+      "correct": 128
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 46
+    },
+    "MMLU-Pro": {
+      "total": 270,
+      "correct": 75
+    }
+  },
+  "gen1p5_continue_orpo_s2026": {
+    "MATH": {
+      "total": 129,
+      "correct": 4
+    },
+    "ALL": {
+      "total": 520,
+      "correct": 140
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 49
+    },
+    "MMLU-Pro": {
+      "total": 247,
+      "correct": 87
+    }
+  },
+  "gen1p5_continue_orpo_s42": {
+    "MATH": {
+      "total": 50,
+      "correct": 4
+    },
+    "ALL": {
+      "total": 544,
+      "correct": 161
+    },
+    "HumanEval+": {
+      "total": 144,
+      "correct": 42
+    },
+    "MMLU-Pro": {
+      "total": 350,
+      "correct": 115
+    }
+  }
+}

@@ -1,0 +1,79 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper via its DOI."
+title: "The Supervision Tradeoff: Format Scaffolds, Judgment Pleasing, and Anti-Calibration in Post-Training"
+abstract: >
+  Dual-metric evaluation of preference-aware fine-tuning on Llama 3.2 11B
+  Vision-Instruct under three supervision regimes (naive SFT, structural-signal
+  ORPO on Reasoning-NEST v2, surface-signal ORPO with confidence-footer pairs),
+  evaluated by a 703-prompt deterministic verifier and a 4-judge cross-lineage
+  frontier panel on a 953-prompt OOD corpus. Documents three-way Supervision
+  Tradeoff: Base dominates Borda above every fine-tuned arm (Alignment Tax),
+  surface-signal ORPO anti-calibrates against an empirical base-rate predictor
+  (Calibration Compulsion / Epistemic Decoys), Group A (sparse) and Group B
+  (dense, 11.1x token-density gap) are statistically indistinguishable on OOD
+  (Density walk-back), and a 3-seed confirmatory replication inverts the
+  fp16-matched paired contrast (Replication Crisis demonstrated; ~11pp seed
+  variance on the SFT arm).
+type: software
+authors:
+  - family-names: MacPherson
+    given-names: Tad
+    affiliation: "Metavolve Labs, Research Division"
+    orcid: "https://orcid.org/0009-0002-8659-7479"
+    email: research@metavolvelabsinc.com
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.19748277
+    description: "Zenodo deposit, version-specific DOI"
+  - type: doi
+    value: 10.5281/zenodo.19748276
+    description: "Zenodo concept DOI (latest version umbrella)"
+repository-code: "https://github.com/codex-curator/supervision-tradeoff"
+url: "https://doi.org/10.5281/zenodo.19748277"
+keywords:
+  - post-training
+  - alignment
+  - alignment tax
+  - supervision tradeoff
+  - three-way tradeoff
+  - ORPO
+  - SFT
+  - preference learning
+  - verifier-grounded evaluation
+  - LLM-as-judge
+  - anti-calibration
+  - calibration compulsion
+  - epistemic decoys
+  - format compulsion
+  - Brier score
+  - Brier skill score
+  - seed variance
+  - replication crisis
+  - single-seed fragility
+  - Reasoning-NEST
+  - Llama 3.2 Vision
+  - NeurIPS 2026
+  - rubric-weighting disagreement
+license: Apache-2.0
+license-url: "https://www.apache.org/licenses/LICENSE-2.0"
+date-released: 2026-04-25
+version: "5.2"
+references:
+  - title: "The Density Imperative: How Semantic Curation Depth Determines Vision-Language Model Capability"
+    type: article
+    authors:
+      - family-names: MacPherson
+        given-names: Tad
+    doi: 10.5281/zenodo.18667735
+  - title: "Cognitive Nutrition: Architecture of a Provenance-Embedded Data Refinery"
+    type: article
+    authors:
+      - family-names: MacPherson
+        given-names: Tad
+    doi: 10.5281/zenodo.18667742
+  - title: "Reasoning-NEST v2 Gen-0 Pilot Corpus"
+    type: dataset
+    authors:
+      - family-names: MacPherson
+        given-names: Tad
+    doi: 10.5281/zenodo.19640552

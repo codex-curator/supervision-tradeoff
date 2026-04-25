@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://metavolve.ai/schemas/reasoning-nest-v2.json",
+  "title": "Reasoning-NEST v2 Record",
+  "description": "Densified metacognitive reflection for Negentropic Self-Correction. Translates a sparse error event into a causally-disentangled, provenance-anchored, 2000-4000 token knowledge object suitable for QLoRA consolidation.",
+  "type": "object",
+  "required": ["event", "reasoning", "causality", "topology", "provenance"],
+  "additionalProperties": false,
+  "properties": {
+    "event": {
+      "type": "object",
+      "description": "Raw sparse log pre-densification.",
+      "required": ["prompt", "failed_output", "correction", "trigger_channel", "signal_tier"],
+      "additionalProperties": false,
+      "properties": {
+        "prompt": { "type": "string", "minLength": 1 },
+        "failed_output": { "type": "string", "minLength": 1 },
+        "correction": { "type": "string", "minLength": 1 },
+        "trigger_channel": {
+          "description": "How the error was detected.",
+          "enum": ["lexical", "semantic", "compiler", "tool", "human", "self_consistency"]
+        },
+        "signal_tier": {
+          "description": "Quality/reliability tier of the detection signal.",
+          "enum": ["clean", "good", "noisy", "weakest"]
+        },
+        "gold_flag": {
+          "type": "boolean",
+          "description": "True if hippocampus surfaced a relevant past lesson but model failed anyway.",
+          "default": false
+        },
+        "constraint_violations": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "reasoning": {
+      "type": "object",
+      "description": "Reconstructed chain-of-thought with annotated divergence.",
+      "required": ["cot_trace", "divergence_index", "failure_narrative"],
+      "additionalProperties": false,
+      "properties": {
+        "cot_trace": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 50,
+          "items": { "$ref": "#/$defs/cot_step" }
+        },
+        "divergence_index": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "step_id where reasoning first deviated from ground truth."
+        },
+        "failure_narrative": { "type": "string", "minLength": 20 },
+        "failure_mechanism": {
+          "description": "Named failure mode.",
+          "enum": [
+            "knowledge_overshadowing",
+            "heuristic_shortcut",
+            "syntax_interference",
+            "inclusive_exclusive_bias",
+            "urgency_bias",
+            "keyword_probability_matching",
+            "early_error_propagation",
+            "constraint_omission",
+            "perceptual_misclassification",
+            "cultural_misreading",
+            "other"
+          ]
+        }
+      }
+    },
+    "causality": {
+      "type": "object",
+      "description": "Structural Causal Model (Pearl) over the failure.",
+      "required": ["graph", "adjustment_formula", "confounders", "adjustment_set"],
+      "additionalProperties": false,
+      "properties": {
+        "graph": { "$ref": "#/$defs/causal_dag" },
+        "adjustment_formula": {
+          "type": "string",
+          "description": "LaTeX backdoor-adjustment formula, e.g. P(Y|do(X)) = \\sum_z P(Y|X,Z=z) P(Z=z)"
+        },
+        "confounders": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Spurious environmental variables (Z): prompt phrasing, token position, formatting, etc."
+        },
+        "adjustment_set": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Minimal sufficient set to control for unbiased estimate of P(Y|do(X))."
+        }
+      }
+    },
+    "topology": {
+      "type": "object",
+      "description": "Domain-agnostic reasoning pattern extracted from the specific failure.",
+      "required": ["error_class", "avoidance_rule", "complexity_score"],
+      "additionalProperties": false,
+      "properties": {
+        "error_class": { "$ref": "#/$defs/error_class" },
+        "avoidance_rule": {
+          "type": "string",
+          "minLength": 20,
+          "description": "The abstract rule that prevents this class of error."
+        },
+        "complexity_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Structural depth of the error [0..1]."
+        },
+        "missing_context": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["fact_uri", "description"],
+            "properties": {
+              "fact_uri": { "type": "string", "format": "uri-reference" },
+              "description": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "description": "Trust and traceability anchors.",
+      "required": ["ppp", "oracle_fingerprint", "trust", "densified_at"],
+      "additionalProperties": false,
+      "properties": {
+        "ppp": { "$ref": "#/$defs/ppp" },
+        "source_event_hash": { "$ref": "#/$defs/sha256_hex" },
+        "oracle_fingerprint": {
+          "type": "object",
+          "description": "Identity of the teachers that produced this record.",
+          "required": ["primary", "secondary", "consensus_method"],
+          "properties": {
+            "primary": { "type": "string", "examples": ["gemini-3-pro-2026-04"] },
+            "secondary": { "type": "string", "examples": ["claude-opus-4-7-1m-2026-04"] },
+            "consensus_method": { "enum": ["field_match", "judge_arbitrated", "single_oracle"] },
+            "judge": { "type": "string", "description": "Only set if consensus_method=judge_arbitrated" },
+            "consensus_score": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        },
+        "trust": { "$ref": "#/$defs/trust_tag" },
+        "densified_at": { "type": "string", "format": "date-time" },
+        "cross_references": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/sha256_hex" },
+          "description": "Related NEST records in the hippocampal store."
+        }
+      }
+    },
+    "token_accounting": {
+      "type": "object",
+      "description": "For verbosity-penalty monitoring during QLoRA consolidation.",
+      "properties": {
+        "total_tokens": { "type": "integer", "minimum": 500, "maximum": 6000 },
+        "per_section": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    }
+  },
+
+  "$defs": {
+    "cot_step": {
+      "type": "object",
+      "required": ["step_id", "thought", "is_valid"],
+      "properties": {
+        "step_id": { "type": "integer", "minimum": 0 },
+        "thought": { "type": "string", "minLength": 1 },
+        "is_valid": { "type": "boolean" },
+        "operation": {
+          "description": "The cognitive operation at this step.",
+          "enum": ["premise", "inference", "computation", "retrieval", "synthesis", "verification", "conclusion"]
+        }
+      }
+    },
+    "causal_dag": {
+      "type": "object",
+      "required": ["nodes", "edges"],
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 20,
+          "items": {
+            "type": "object",
+            "required": ["node_id", "label", "type"],
+            "properties": {
+              "node_id": { "type": "string", "pattern": "^[A-Za-z_][A-Za-z0-9_]*$" },
+              "label": { "type": "string" },
+              "type": {
+                "enum": ["causal_feature", "confounder", "outcome", "mediator", "collider", "instrument"],
+                "description": "SCM role: X=causal_feature, Z=confounder, Y=outcome, M=mediator."
+              }
+            }
+          }
+        },
+        "edges": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["from", "to"],
+            "properties": {
+              "from": { "type": "string" },
+              "to": { "type": "string" },
+              "causal_mechanism": {
+                "type": "string",
+                "description": "Functional form, e.g. Additive Noise Model, Linear Regression, Nonlinear."
+              }
+            }
+          }
+        }
+      }
+    },
+    "error_class": {
+      "enum": [
+        "compiler_syntax",
+        "runtime_semantic_code",
+        "math_logic_fallacy",
+        "factual_hallucination",
+        "multi_step_planning",
+        "visual_perceptual",
+        "cultural_contextual"
+      ]
+    },
+    "ppp": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$",
+      "description": "256-bit Persistent Provenance Pointer (SHA-256 hex)."
+    },
+    "sha256_hex": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "trust_tag": {
+      "type": "object",
+      "required": ["tier", "gradient"],
+      "properties": {
+        "tier": {
+          "enum": ["inferred:model", "verified:tool", "verified:human", "blended"]
+        },
+        "gradient": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Epistemic confidence [0..1]."
+        },
+        "blended_components": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["source", "weight"],
+            "properties": {
+              "source": { "enum": ["inferred:model", "verified:tool", "verified:human"] },
+              "weight": { "type": "number", "minimum": 0, "maximum": 1 }
+            }
+          }
+        },
+        "verified_by": {
+          "type": "string",
+          "description": "Human reviewer id or tool name. Required when tier is verified:*."
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "tier": { "const": "blended" } } },
+          "then": { "required": ["blended_components"] }
+        }
+      ]
+    }
+  }
+}

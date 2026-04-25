@@ -1,0 +1,142 @@
+{
+  "variants": {
+    "A: Full panel (4 judges, 4-judge intersection on Gemini-covered)": {
+      "n_events": 874,
+      "n_judges": 4,
+      "borda_normalized": {
+        "base": 0.6503,
+        "groupa": 0.5652,
+        "groupb": 0.5747,
+        "gen1p5continue": 0.3991,
+        "gen1p5": 0.4183,
+        "gen1": 0.5094,
+        "gen1p5confidence": 0.3931,
+        "gen1continue": 0.4855
+      },
+      "ranking": [
+        "base",
+        "groupb",
+        "groupa",
+        "gen1",
+        "gen1continue",
+        "gen1p5",
+        "gen1p5continue",
+        "gen1p5confidence"
+      ],
+      "unanimous_last": {
+        "gen1p5": 42,
+        "gen1p5confidence": 72,
+        "gen1p5continue": 47,
+        "groupa": 11,
+        "groupb": 18,
+        "gen1": 18,
+        "gen1continue": 13,
+        "base": 5
+      },
+      "unanimous_first": {
+        "groupb": 31,
+        "gen1": 23,
+        "base": 63,
+        "gen1continue": 12,
+        "gen1p5": 20,
+        "gen1p5confidence": 25,
+        "groupa": 30,
+        "gen1p5continue": 12
+      }
+    },
+    "B: Claude+GPT+Grok only, SAME Gemini-covered events (sensitivity)": {
+      "n_events": 874,
+      "n_judges": 3,
+      "borda_normalized": {
+        "base": 0.6467,
+        "groupa": 0.5635,
+        "groupb": 0.5775,
+        "gen1p5continue": 0.3932,
+        "gen1p5": 0.4142,
+        "gen1": 0.499,
+        "gen1p5confidence": 0.422,
+        "gen1continue": 0.4795
+      },
+      "ranking": [
+        "base",
+        "groupb",
+        "groupa",
+        "gen1",
+        "gen1continue",
+        "gen1p5confidence",
+        "gen1p5",
+        "gen1p5continue"
+      ],
+      "unanimous_last": {
+        "groupb": 20,
+        "gen1": 23,
+        "gen1p5": 58,
+        "gen1p5confidence": 79,
+        "gen1p5continue": 66,
+        "groupa": 15,
+        "gen1continue": 22,
+        "base": 7
+      },
+      "unanimous_first": {
+        "groupb": 43,
+        "base": 87,
+        "gen1": 29,
+        "gen1continue": 16,
+        "gen1p5": 25,
+        "gen1p5confidence": 35,
+        "groupa": 35,
+        "gen1p5continue": 14
+      }
+    },
+    "C: Claude+GPT+Grok only, ALL events they cover (Gemini-excluded wider set)": {
+      "n_events": 950,
+      "n_judges": 3,
+      "borda_normalized": {
+        "base": 0.6451,
+        "groupa": 0.5637,
+        "groupb": 0.576,
+        "gen1p5continue": 0.393,
+        "gen1p5": 0.414,
+        "gen1": 0.5007,
+        "gen1p5confidence": 0.4234,
+        "gen1continue": 0.4799
+      },
+      "ranking": [
+        "base",
+        "groupb",
+        "groupa",
+        "gen1",
+        "gen1continue",
+        "gen1p5confidence",
+        "gen1p5",
+        "gen1p5continue"
+      ],
+      "unanimous_last": {
+        "groupb": 21,
+        "gen1": 25,
+        "gen1p5": 65,
+        "gen1p5confidence": 87,
+        "gen1p5continue": 71,
+        "groupa": 18,
+        "gen1continue": 26,
+        "base": 7
+      },
+      "unanimous_first": {
+        "groupb": 44,
+        "base": 90,
+        "gen1": 30,
+        "gen1continue": 16,
+        "gen1p5": 26,
+        "gen1p5confidence": 37,
+        "groupa": 36,
+        "gen1p5continue": 15
+      }
+    }
+  },
+  "robustness": {
+    "a_vs_b_ranking_identical": false,
+    "a_vs_c_ranking_identical": false,
+    "spearman_rho_a_b": 0.9285714285714286,
+    "spearman_rho_a_c": 0.9285714285714286
+  }
+}
