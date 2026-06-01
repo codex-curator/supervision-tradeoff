@@ -8,4 +8,4 @@ protobuf==5.28.3
 google-cloud-storage==2.18.2
 huggingface-hub==0.26.2
 tqdm==4.66.5
-pillow==10.4.0
+pillow==12.2.0
