@@ -4,7 +4,7 @@ peft>=0.18.1
 accelerate==1.1.1
 bitsandbytes==0.44.1
 sentencepiece==0.2.0
-protobuf==5.28.3
+protobuf==5.29.6
 google-cloud-storage==2.18.2
 huggingface-hub==0.26.2
 tqdm==4.66.5
