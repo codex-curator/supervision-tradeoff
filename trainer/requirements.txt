@@ -1,6 +1,6 @@
 # Loose upper bounds on Unsloth after 2024.11.10 failed with return_logits kwarg
 # mismatch. Pinning tightly proved brittle; letting pip resolve Unsloth 2025.x.
-transformers>=4.46,<4.52
+transformers>=5.5.0,<5.6
 peft>=0.18.1
 accelerate>=1.1
 bitsandbytes>=0.44
